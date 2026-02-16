@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="124.62dp"
+    android:height="37.48dp"
+    android:autoMirrored="true"
+    android:viewportWidth="124.62"
+    android:viewportHeight="37.48">
+    <path
+        android:fillAlpha="0.268"
+        android:fillColor="#fff"
+        android:pathData="M112.81,15.57l8.93,8.94a1.68,1.68 0,0 0,2.38 0,1.7 1.7,0 0,0 0,-2.39L114.01,11.99a1.68,1.68 0,0 0,-2.33 -0.05L101.49,22.11a1.69,1.69 0,0 0,2.38 2.39Z"
+        android:strokeAlpha="0.268" />
+    <path
+        android:fillAlpha="0.268"
+        android:fillColor="#fff"
+        android:pathData="M11.81,28.05l8.93,8.94a1.68,1.68 0,0 0,2.38 0,1.7 1.7,0 0,0 0,-2.39L13.01,24.47a1.68,1.68 0,0 0,-2.33 -0.05L0.49,34.59a1.69,1.69 0,0 0,2.38 2.39Z"
+        android:strokeAlpha="0.268" />
+    <path
+        android:fillAlpha="0.268"
+        android:fillColor="#fff"
+        android:pathData="M112.81,4.07l8.93,8.94a1.68,1.68 0,0 0,2.38 0,1.7 1.7,0 0,0 0,-2.39L114.01,0.49a1.68,1.68 0,0 0,-2.33 -0.05L101.49,10.61a1.69,1.69 0,0 0,2.38 2.39Z"
+        android:strokeAlpha="0.268" />
+    <path
+        android:fillAlpha="0.268"
+        android:fillColor="#fff"
+        android:pathData="M11.81,16.54l8.93,8.94a1.68,1.68 0,0 0,2.38 0,1.7 1.7,0 0,0 0,-2.39L13.01,12.97a1.68,1.68 0,0 0,-2.33 -0.05L0.49,23.08a1.69,1.69 0,0 0,2.38 2.39Z"
+        android:strokeAlpha="0.268" />
+</vector>

@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Synapse</string>
+    <string name="connexion">Se Connecter</string>
+
+    <string name="email">Email</string>
+    <string name="password">Mot de passe</string>
+    <string name="forgot_password">Mot de passe oublié ?</string>
+    <string name="recover_your_pwd">Recover your password </string>
+    <string name="send">Envoyer </string>
+    <string name="log_to_your_account">Se connecter à votre compte </string>
+    <string name="request_sent_with_success">Demande envoyée avec succès</string>
+    <string name="check_your_email_addrss_to_get_your_password">Vérifiez votre adresse mail pour recevoir votre mot de passe</string>
+    <string name="didnt_receive_your_code">Vous n\'avez pas reçu votre code ?</string>
+    <string name="title_feature_splachscreen">Module Title</string>
+    <string name="title_dynamicfeature">Module Title</string>
+    <string name="welcome">Bienvenue !</string>
+    <string name="you_have">Vous avez </string>
+    <string name="pts">pts</string>
+    <string name="nbr_points_to_give">+ %d points à offrir</string>
+    <string name="details">Détails</string>
+    <string name="notifications">Notifications</string>
+    <string name="see_all">Voir plus</string>
+    <string name="challenges">Challenges</string>
+    <string name="challenge">Challenge</string>
+    <string name="a_new_challenge_has_been_assigned_to_you">Un nouveau challenge vous a été assigné .</string>
+    <string name="recent_recognitions">Dernières reconnaissances</string>
+    <string name="points_for">Points pour</string>
+    <string name="from">de la part de</string>
+    <string name="recent_objectives">Objectifs en progression</string>
+    <string name="add_recognition">Ajouter une reconnaissance</string>
+    <string name="recognition">Reconnaissance</string>
+    <string name="home">Accueil</string>
+    <string name="leaderbord">Leaderbord</string>
+    <string name="more">Plus</string>
+    <string name="profil">Profil</string>
+    <string name="bio_here">Bio ici</string>
+    <string name="points_to_give">points à offrir</string>
+    <string name="points_to_spend">points à échanger</string>
+    <string name="redeem_points">Échanger vos points</string>
+    <string name="set_a_goal">Assigner un objectif</string>
+    <string name="recognize_a_peer">Reconnaitre un pair</string>
+    <string name="recently_recognized">Récemment reconnus</string>
+    <string name="choose_a_peer">Choisir un pair</string>
+    <string name="search">Recherche</string>
+    <string name="cont">Continuer</string>
+    <string name="recognition_type">Types de reconnaissance</string>
+    <string name="points_to_add">Les points à offrir (Vous avez %d points)</string>
+    <string name="points_number">%d Points</string>
+    <string name="points">Points</string>
+    <string name="upload">Télécharger</string>
+    <string name="comment_optional">Commentaire (Optionnel)</string>
+    <string name="upload_photos_optional">Télécharger photos (Optionnel)</string>
+    <string name="add_comment">Ajouter un commentaire</string>
+    <string name="public_post">Publication publique</string>
+    <string name="not_visible_to_anyone">Visible pour tous</string>
+    <string name="preview">Aperçus</string>
+    <string name="dont_show_preview">Afficher l\'aperçu</string>
+    <string name="cancel">Annuler</string>
+    <string name="confirmation">Confirmation</string>
+    <string name="no">Non</string>
+    <string name="yes">Oui</string>
+    <string name="confirm">Confirmer</string>
+    <string name="check_your_email_addrrss_to_get_your_new_password">Check your email address to get your new password</string>
+    <string name="settings">Paramètres</string>
+    <string name="check_internet_login">Merci de vérifier votre connexion internet et d\'essayez à nouveau !</string>
+    <string name="check_internet_or_entries">Merci de vérifier vos champs, votre connexion internet et d\'essayez à nouveau !</string>
+    <string name="check_entries">Veuillez vérifier votre adresse mail et votre mot de passe !</string>
+    <string name="verification_code">Code de vérification</string>
+    <string name="next">Suivant</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="password_changed_succesfuly">Le mot de passe a été modifié avec succès</string>
+    <string name="verify_code">Merci de vérifier votre code de vérification !</string>
+    <string name="email_address">Entrez votre adresse mail</string>
+    <string name="enter_the_verification_code">Entrez votre code de vérification</string>
+    <string name="new_password">Nouveau mot de passe</string>
+    <string name="your_password_must_be_secure_and_contain_at_least_8_characters">Votre mot de passe doit être sécurisé et contenir au moins 8 caractères</string>
+    <string name="password_changed_succefuly">Le mot de passe a été modifié avec succès !</string>
+    <string name="invalid_mail_address">L’adresse mail n\'est pas valide</string>
+    <string name="missing_mail_address">Le champ adresse mail est manquant</string>
+    <string name="verify_email_address">Veuillez vérifier votre adresse mail</string>
+    <string name="edit_profil">Modifier le profil</string>
+    <string name="full_name">Nom complet</string>
+    <string name="first_name">Prénom</string>
+    <string name="last_name">Nom</string>
+    <string name="bio">Bio</string>
+    <string name="function">Fonction</string>
+    <string name="phone_number">Phone number</string>
+    <string name="save">Sauvegarder</string>
+    <string name="goals">Objectifs</string>
+    <string name="my_goals">Mes Objectifs</string>
+    <string name="all">Tous</string>
+    <string name="done">Terminé</string>
+    <string name="in_progress">En cours</string>
+    <string name="communication">Communication</string>
+    <string name="manager">Manager</string>
+    <string name="description">Description</string>
+    <string name="note">Note</string>
+    <string name="date">Date</string>
+    <string name="tasks">Tâches</string>
+    <string name="badge">Badge</string>
+    <string name="submit">Soumettre</string>
+    <string name="my_team_goals">Les objectifs de mon équipe</string>
+    <string name="recommend">Recommander</string>
+    <string name="end_objectiv">Fin de l\'objectif</string>
+    <string name="are_you_sure_to_end_objectives">Voulez vous confirmer la complétion de cet objectif ?</string>
+    <string name="please_select_a_peer">Veuillez sélectionner un collaborateur !</string>
+    <string name="d_connection">Déconnexion</string>
+    <string name="check">Vérifier</string>
+    <string name="leaderboard">Leaderboard</string>
+    <string name="rec_added_succesfuly">Reconnaissance ajoutée avec succès !</string>
+    <string name="recieved">Reçu</string>
+    <string name="there_seems_to_be_a_problem">Une erreur s\'est produite, Réessayer à nouveau !</string>
+    <string name="history">Historique</string>
+    <string name="gifts">Cadeaux</string>
+    <string name="period">Période</string>
+    <string name="type">Type</string>
+    <string name="this_week">Cette semaine</string>
+    <string name="last_month">Dernier mois</string>
+    <string name="last_three_month">Avant dernier mois</string>
+    <string name="this_week_toast_message">Cette semaine est sélectionné !</string>
+    <string name="this_month_toast_message">Ce mois est sélectionné !</string>
+    <string name="last_month_toast_message">Le dernier mois est sélectionné !</string>
+    <string name="last_three_month_toast_message">L\'avant dernier mois est séléctionné !</string>
+    <string name="sent">Envoyé</string>
+    <string name="top_appreciated">Top Appréciés</string>
+    <string name="top_generous">Top Généreux</string>
+    <string name="redeem">Acheter</string>
+    <string name="costs">Coûte :&#160;</string>
+    <string name="are_you_sure_to_claim_this_gift">Êtes-vous sûr de vouloir réclamer ce cadeau ?</string>
+    <string name="gift_success">Cadeau réclamé avec succès !</string>
+    <string name="company">Entreprises</string>
+    <string name="choose_your_company_to_continue">Choisissez votre entreprise pour continuer</string>
+    <string name="please_choose_a_tenant">Please choose a tenant</string>
+    <string name="notifications_alert">Alerte des notifications</string>
+    <string name="turn_off_notifications">Désactiver les notifications</string>
+    <string name="recognition_feed">Fil de reconnaissance</string>
+    <string name="tasks_upsated_succesfuly">Tâche(s) soumise(s) avec succès !</string>
+    <string name="error_when_updating_tasks">Erreur lors de la mise à jour des Tâches !</string>
+    <string name="goal_closed">Objectif clôturé avec succès !</string>
+
+    <string name="please_select_a_task_to_terminate">Veuillez choisir une Tâche pour terminer !</string>
+    <string name="collaborator">Collaborateur</string>
+    <string name="verify_nbr_of_pts">Le nombre de points doit être positif !</string>
+    <string name="insufficient_nbr_of_pts">Vous n\'avez pas assez de points !</string>
+    <string name="enter_your_email_and_password_to_sign_in">Entrez votre adresse mail et votre mot de passe pour continuer</string>
+    <string name="profile_updated_succesfuly">Le profil a été mis à jour avec succès !</string>
+    <string name="the_field_bio_is_empty">Veuillez entrer votre Biographie !</string>
+    <string name="the_field_lastname_is_empty">Veuillez entrer votre nom !</string>
+    <string name="the_field_firstname_is_empty">Veuillez entrer votre prénom !</string>
+    <string name="select_a_collaborator">Sélectionner un collaborateur</string>
+    <string name="skills_to_enhance">Compétences à améliorer</string>
+    <string name="note_optional">Note (Optionnelle)</string>
+    <string name="add_a_note">Ajouter une note</string>
+    <string name="due_date">Date d\'échéance</string>
+    <string name="add_a_date">Ajouter une date</string>
+    <string name="select_a_date">Sélectionner une date</string>
+    <string name="ok">OK</string>
+    <string name="add">Ajouter</string>
+    <string name="badge_preview">Aperçu du Badge</string>
+    <string name="error_while_adding_number_of_points">Erreur lors de l\'ajout du nombre de points !</string>
+
+    <string name="some_fields_are_empty">Quelques champs sont vides !</string>
+    <string name="goal_messing_collaborator">Veuillez sélectionner un collaborateur !</string>
+    <string name="goal_messing_name">Veuillez entrer le nom de l\'objectif !</string>
+    <string name="goal_messing_skill">Veuillez sélectionner une compétence à améliorer !</string>
+    <string name="goal_messing_task">Veillez sélectionner au moin une tâche !</string>
+    <string name="goal_messing_due_date">Veuillez ajouter une date !</string>
+    <string name="goal_messing_point">Veuillez entrer le nombre de points !</string>
+    <string name="goal_add_success">Objectif ajouté avec succès !</string>
+    <string name="number_of_points">Nombre de points</string>
+    <string name="nom">Nom</string>
+    <string name="specify_a_name_for_this_goal">Spécifiez un nom pour cet objectif</string>
+    <string name="comment">Commentaire</string>
+    <string name="goal">Objectif</string>
+    <string name="gift">Cadeau</string>
+    <string name="like">Aime</string>
+
+    <string name="channelid">CHANNEl_ID</string>
+    <string name="comments">Commentaires</string>
+    <string name="write_a_comment">Écrire un commentaire…</string>
+    <string name="you_have_redeemed">Vous avez échangé vos points par %s</string>
+    <string name="gift_redeemed">Cadeau échangé</string>
+
+    <string name="would_you_like_to_contribute_the_awards">Voulez-vous contribuer aux prix attribués à cet objectif ?</string>
+    <string name="please_select_a_rec_type">Veuillez sélectionner un type de reconnaissance !</string>
+    <string name="now">Maintenant</string>
+    <string name="filtre">Filtre</string>
+    <string name="this_month">Ce mois-ci</string>
+    <string name="annuler">Annuler</string>
+    <string name="galerie">Galerie</string>
+    <string name="camera">Camera</string>
+    <string name="file_name_ext">File name.ext</string>
+    <string name="ux_ui_designer">UX / UI Designer</string>
+    <string name="back">Retour</string>
+    <string name="profile">Profil</string>
+    <string name="_1_hour">1 heure</string>
+    <string name="_3_hours">3 heures</string>
+    <string name="_24_hours">24 heures</string>
+    <string name="until_next_reactivation">Jusqu\'à réactivation</string>
+    <string name="on">Active</string>
+    <string name="add_a_badge">Ajouter un badge</string>
+
+    <string name="rationale_camera">Cette application a besoin d\'accéder à votre camera pour prendre des photos !</string>
+
+    <string name="unknown">Inconnue</string>
+
+    <string name="cropping_cancelled">le recadrage de l\'image a été annulé par l\'utilisateur</string>
+    <string name="cropping_failed">le recadrage de l\'image a échoué</string>
+
+    <string name="plus">+</string>
+    <string name="minus">-</string>
+
+    <string name="point_nbr_received">A reçu %d</string>
+    <string name="point_nbr_received_plurals">ont reçu %d</string>
+    <string name="nbr_comments">%d Commentaires</string>
+    <string name="nbr_likes">%d Aimes</string>
+    <string name="nbr_photos">%d Photo(s)</string>
+    <string name="nbr_others">et %d autres</string>
+
+    <string name="nbr_likes_dialog">%d Aime(s)</string>
+
+    <string name="point_recieved">Points reçus</string>
+    <string name="point_recieved_from">Vous avez reçu des points de %1s %2s</string>
+
+    <string name="point_sent">Points envoyés</string>
+    <string name="point_sent_to">Vous avez envoyé des points à %1s %2s</string>
+
+    <string name="wizard_first_title"><![CDATA[<font color=\'#02B2B2\'>Reconnaissance</font>]]> en milieu de travail !</string>
+    <string name="wizard_first_description"><![CDATA[<font color=\'#02B2B2\'>La reconnaissance</font>]]>, c\'est la reconnaissance du personnel d\'une entreprise pour ses <![CDATA[<font color=\'#02B2B2\'>performances exceptionnelles !</font>]]> Avec Synapse vous pouvez être <![CDATA[<font color=\'#02B2B2\'>récompensé</font>]]> par vos pairs grâce à sa fonction de reconnaissance <![CDATA[<font color=\'#02B2B2\'>peer to peer</font>]]> !</string>
+    <string name="wizard_second_title"><![CDATA[<font color=\'#02B2B2\'>Améliorez</font>]]> les compétences de votre équipe !</string>
+    <string name="wizard_second_description">Grâce à la fonctionnalité <![CDATA[<font color=\'#02B2B2\'><b>Développement personnel</b></font>]]>, Synapse vous aide à assurer une meilleure <![CDATA[<font color=\'#02B2B2\'>montée en compétences</font>]]> pour vous et <![CDATA[<font color=\'#02B2B2\'>la performance de votre équipe !</font>]]></string>
+    <string name="wizard_third_title"><![CDATA[<font color=\'#02B2B2\'>Boutique de cadeaux !</font>]]></string>
+    <string name="wizard_third_description">Une <![CDATA[<font color=\'#02B2B2\'>boutique de cadeaux</font>]]> sera à votre disposition pour <![CDATA[<font color=\'#02B2B2\'>échanger vos points Jackpot</font>]]> contre de superbes <![CDATA[<font color=\'#02B2B2\'>cadeaux</font>]]> suggérés !</string>
+
+    <string name="wizard_next">Suivant</string>
+    <string name="wizard_skip">Passer</string>
+    <string name="wizard_get_started">Commencer</string>
+
+    <string name="more_personal_development">Développement personnel</string>
+    <string name="more_gift_shop">Boutique</string>
+    <string name="more_settings">Paramètres</string>
+    <string name="more_logout">Se déconnecter</string>
+
+    <string name="remaining_units">Unités restantes</string>
+    <string name="days_left">jours restants</string>
+
+    <string name="time_now">Maintenant</string>
+    <string name="time_one_minute_ago">Il y a une minute</string>
+    <string name="time_n_minutes_ago">Il y a %d minutes</string>
+    <string name="time_one_hour_ago">Il y a une heure</string>
+    <string name="time_n_hours_ago">il y a %d heures</string>
+    <string name="time_yesterday">Hier</string>
+    <string name="time_days_ago">il y a %d jours</string>
+
+    <string name="time_one_minute_left">Il reste une minute</string>
+    <string name="time_n_minutes_left">%d minutes restantes</string>
+    <string name="time_one_hour_left">Il reste une heure</string>
+    <string name="time_n_hours_left">%d heures restantes</string>
+    <string name="time_days_left">%d jours restants</string>
+
+    <string name="dialog_photo_picker_title">Ajouter une Photo!</string>
+    <string name="dialog_photo_picker_option_camera">Prendre une Photo</string>
+    <string name="dialog_photo_picker_option_gallery">Choisir depuis la galerie</string>
+    <string name="dialog_photo_picker_option_cancel">Annuler</string>
+
+    <string name="by">De : %s</string>
+
+    <string name="off_one_hour">Désactivé (1 heure)</string>
+    <string name="off_three_hour">Désactivé (3 heures)</string>
+    <string name="off_one_day">Désactivé (24 heures)</string>
+    <string name="off_next_react">Désactivé (Jusqu\'à la prochaine réactivation)</string>
+
+</resources>

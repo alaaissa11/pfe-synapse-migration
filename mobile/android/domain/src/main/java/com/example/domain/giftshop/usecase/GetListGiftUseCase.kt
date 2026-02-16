@@ -1,0 +1,13 @@
+package com.example.domain.giftshop.usecase
+
+import com.example.domain.common.BaseResult
+import com.example.domain.giftshop.dto.GiftShopResponse
+import com.example.domain.giftshop.repository.GiftShopRepository
+import kotlinx.coroutines.flow.Flow
+import javax.inject.Inject
+
+class GetListGiftUseCase @Inject constructor(private val giftshopRepository: GiftShopRepository) {
+    suspend operator fun invoke(url: String, ): Flow<BaseResult<ArrayList<GiftShopResponse>, String>> {
+        return giftshopRepository.getListGift(url)
+    }
+}

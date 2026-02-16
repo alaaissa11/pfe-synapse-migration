@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/main_secondary" android:state_enabled="true" /> <!-- pressed -->
+    <item android:color="@color/grey_500" android:state_enabled="false" /> <!-- focused -->
+    <!--When Button is in selected state -->
+    <item android:color="@color/main_secondary" android:state_selected="true" />
+    <item android:color="@color/main_secondary" android:state_pressed="true" />
+    <item android:color="@color/grey_500" android:state_selected="false" />
+    <!--Default Background Color -->
+    <item android:color="@color/main_secondary" /> <!-- default -->
+
+</selector>

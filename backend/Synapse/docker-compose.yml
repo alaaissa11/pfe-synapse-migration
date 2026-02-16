@@ -1,0 +1,68 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:13
+    container_name: postgres_db
+    environment:
+      POSTGRES_DB: Synapse
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 0000
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d Synapse"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - app-network
+
+  synapse-api:  # ⬅️ CORRECTION : synapse-api (avec tiret)
+    build:
+      context: .
+      dockerfile: API/Dockerfile
+    container_name: synapse_api  # ⬅️ Ici ça peut être underscore
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:80
+      - ConnectionStrings__DefaultConnection=Host=host.docker.internal;Port=5432;Database=Synapse;Username=postgres;Password=0000;
+      - ConnectionStrings__SynapseContext=Host=host.docker.internal;Port=5432;Database=Synapse;Username=postgres;Password=0000;
+      - ConnectionStrings__ReadConnection=Host=host.docker.internal;Port=5432;Database=Synapse;Username=postgres;Password=0000;
+      - ConnectionStrings__WriteConnection=Host=host.docker.internal;Port=5432;Database=Synapse;Username=postgres;Password=0000;
+      - ConnectionStrings__QueryConnection=Host=host.docker.internal;Port=5432;Database=Synapse;Username=postgres;Password=0000;
+      
+      - DataConnection__PG_HOST=host.docker.internal
+      - DataConnection__PG_DATABASE=Synapse
+      - DataConnection__PG_USERNAME=postgres
+      - DataConnection__PG_PASSWORD=0000
+      - StaticFilesBaseUrl=http://localhost:42901/files
+
+      - PG_HOST=host.docker.internal
+      - PG_DATABASE=Synapse
+      - PG_USERNAME=postgres
+      - PG_PASSWORD=0000
+    ports:
+      - "42901:80"
+    volumes:
+      - app_data:/data/files 
+    networks:
+      - app-network
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  app_data:
+
+networks:
+  app-network:
+    driver: bridge
+
+
+
+

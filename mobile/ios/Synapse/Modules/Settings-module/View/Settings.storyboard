@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="19162" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19144"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="geoma-regular-demo.ttf">
+            <string>GeomaRegularDemo</string>
+        </array>
+    </customFonts>
+    <scenes>
+        <!--Settings View Controller-->
+        <scene sceneID="s0d-6b-0kx">
+            <objects>
+                <viewController storyboardIdentifier="SettingsViewController" id="Y6W-OH-hqX" customClass="SettingsViewController" customModule="Synapse" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="5EZ-qb-Rvc">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Notifications" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="TCi-iH-dtT">
+                                <rect key="frame" x="30" y="77" width="103" height="21"/>
+                                <fontDescription key="fontDescription" name="GeomaRegularDemo" family="Geoma Regular Demo" pointSize="18"/>
+                                <color key="textColor" red="0.074509803921568626" green="0.36470588235294116" blue="0.87450980392156863" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" alpha="0.5" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Notifications alerts" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="rHn-JM-YbJ">
+                                <rect key="frame" x="30" y="118" width="127" height="18"/>
+                                <fontDescription key="fontDescription" name="GeomaRegularDemo" family="Geoma Regular Demo" pointSize="15"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" alpha="0.5" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Off" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="EnW-88-jPA">
+                                <rect key="frame" x="30" y="136" width="16" height="14"/>
+                                <fontDescription key="fontDescription" name="ArialMT" family="Arial" pointSize="12"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="vFw-OE-akf">
+                                <rect key="frame" x="335" y="111.5" width="51" height="31"/>
+                                <color key="onTintColor" red="0.86274509803921573" green="0.93725490196078431" blue="0.93725490196078431" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="thumbTintColor" red="0.0078431372550000003" green="0.68627450980000004" blue="0.68627450980000004" alpha="1" colorSpace="calibratedRGB"/>
+                            </switch>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="vDu-zF-Fre"/>
+                        <color key="backgroundColor" red="0.96470588235294119" green="0.96470588235294119" blue="0.96470588235294119" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstItem="EnW-88-jPA" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" constant="30" id="5XU-M4-j0Z"/>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="trailing" secondItem="vFw-OE-akf" secondAttribute="trailing" constant="30" id="GdZ-IN-JZv"/>
+                            <constraint firstItem="vFw-OE-akf" firstAttribute="centerY" secondItem="rHn-JM-YbJ" secondAttribute="centerY" id="LU0-Wk-8In"/>
+                            <constraint firstItem="rHn-JM-YbJ" firstAttribute="top" secondItem="TCi-iH-dtT" secondAttribute="bottom" constant="20" id="chB-xL-kGw"/>
+                            <constraint firstItem="TCi-iH-dtT" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" constant="30" id="czg-LV-Da1"/>
+                            <constraint firstItem="EnW-88-jPA" firstAttribute="top" secondItem="rHn-JM-YbJ" secondAttribute="bottom" id="ehn-Ml-I1P"/>
+                            <constraint firstItem="TCi-iH-dtT" firstAttribute="top" secondItem="vDu-zF-Fre" secondAttribute="top" constant="33" id="hzx-az-RQN"/>
+                            <constraint firstItem="rHn-JM-YbJ" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" constant="30" id="wIf-Lb-iZ6"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="label" destination="EnW-88-jPA" id="YvA-gA-Wmy"/>
+                        <outlet property="sousTitle" destination="rHn-JM-YbJ" id="iWA-Bi-vEB"/>
+                        <outlet property="switchNotif" destination="vFw-OE-akf" id="Hak-ry-7nI"/>
+                        <outlet property="titleLabel" destination="TCi-iH-dtT" id="SsR-hU-3WB"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ief-a0-LHa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="368" y="-200"/>
+        </scene>
+        <!--Settings Pop Up View Controller-->
+        <scene sceneID="qel-1w-Xbc">
+            <objects>
+                <viewController storyboardIdentifier="SettingsPopUpViewController" id="tTs-hs-SEx" customClass="SettingsPopUpViewController" customModule="Synapse" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="7Ha-rZ-9Rj">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="EjB-Mm-1Wc">
+                                <rect key="frame" x="42" y="255" width="330" height="386"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ldD-sR-db5">
+                                        <rect key="frame" x="169" y="304" width="121" height="42"/>
+                                        <color key="backgroundColor" red="0.0078431372550000003" green="0.69803921570000005" blue="0.69803921570000005" alpha="1" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="42" id="UEb-NI-IgV"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" name="GeomaRegularDemo" family="Geoma Regular Demo" pointSize="18"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" title="Save">
+                                            <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                        <connections>
+                                            <action selector="saveAction:" destination="tTs-hs-SEx" eventType="touchUpInside" id="xtm-tH-54z"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="USE-2U-8fl">
+                                        <rect key="frame" x="40" y="304" width="109" height="42"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="42" id="oTl-mA-W56"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" name="GeomaRegularDemo" family="Geoma Regular Demo" pointSize="18"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" title="Cancel">
+                                            <color key="titleColor" red="0.59215686270000001" green="0.59215686270000001" blue="0.59215686270000001" alpha="1" colorSpace="calibratedRGB"/>
+                                        </state>
+                                        <connections>
+                                            <action selector="cancelAction:" destination="tTs-hs-SEx" eventType="touchUpInside" id="yxo-0J-cAN"/>
+                                        </connections>
+                                    </button>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Turn off notifications" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KhK-Oc-Tr3">
+                                        <rect key="frame" x="30" y="40" width="270" height="23.5"/>
+                                        <fontDescription key="fontDescription" name="GeomaRegularDemo" family="Geoma Regular Demo" pointSize="20"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="7Uu-mA-usx">
+                                        <rect key="frame" x="35" y="93.5" width="260" height="184"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="VP4-pl-iwS">
+                                                <rect key="frame" x="0.0" y="0.0" width="260" height="31"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" alpha="0.5" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="1 hour" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="s4I-VN-c5a">
+                                                        <rect key="frame" x="0.0" y="0.0" width="211" height="31"/>
+                                                        <fontDescription key="fontDescription" name="GeomaRegularDemo" family="Geoma Regular Demo" pointSize="16"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="6VQ-BC-QfN">
+                                                        <rect key="frame" x="211" y="0.0" width="51" height="31"/>
+                                                        <color key="onTintColor" red="0.86274509799999999" green="0.93725490199999995" blue="0.93725490199999995" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                        <color key="thumbTintColor" red="0.0078431372550000003" green="0.68627450980000004" blue="0.68627450980000004" alpha="1" colorSpace="calibratedRGB"/>
+                                                    </switch>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="rZk-sn-On6">
+                                                <rect key="frame" x="0.0" y="51" width="260" height="31"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" alpha="0.5" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="3 hours" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="IXE-bN-NKf">
+                                                        <rect key="frame" x="0.0" y="0.0" width="211" height="31"/>
+                                                        <fontDescription key="fontDescription" name="GeomaRegularDemo" family="Geoma Regular Demo" pointSize="16"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="q8W-MG-qMR">
+                                                        <rect key="frame" x="211" y="0.0" width="51" height="31"/>
+                                                        <color key="onTintColor" red="0.86274509799999999" green="0.93725490199999995" blue="0.93725490199999995" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                        <color key="thumbTintColor" red="0.0078431372550000003" green="0.68627450980000004" blue="0.68627450980000004" alpha="1" colorSpace="calibratedRGB"/>
+                                                    </switch>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="pAb-OH-tRU">
+                                                <rect key="frame" x="0.0" y="102" width="260" height="31"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" alpha="0.5" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="24 hours" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ujf-IA-Z4w">
+                                                        <rect key="frame" x="0.0" y="0.0" width="211" height="31"/>
+                                                        <fontDescription key="fontDescription" name="GeomaRegularDemo" family="Geoma Regular Demo" pointSize="16"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="bhe-Yv-I6c">
+                                                        <rect key="frame" x="211" y="0.0" width="51" height="31"/>
+                                                        <color key="onTintColor" red="0.86274509799999999" green="0.93725490199999995" blue="0.93725490199999995" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                        <color key="thumbTintColor" red="0.0078431372550000003" green="0.68627450980000004" blue="0.68627450980000004" alpha="1" colorSpace="calibratedRGB"/>
+                                                    </switch>
+                                                </subviews>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="had-he-aPV">
+                                                <rect key="frame" x="0.0" y="153" width="260" height="31"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" alpha="0.5" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Until next reactivation" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="N0d-Ga-RxA">
+                                                        <rect key="frame" x="0.0" y="0.0" width="211" height="31"/>
+                                                        <fontDescription key="fontDescription" name="GeomaRegularDemo" family="Geoma Regular Demo" pointSize="16"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="Ihk-z3-PFn">
+                                                        <rect key="frame" x="211" y="0.0" width="51" height="31"/>
+                                                        <color key="onTintColor" red="0.86274509799999999" green="0.93725490199999995" blue="0.93725490199999995" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                        <color key="thumbTintColor" red="0.0078431372550000003" green="0.68627450980000004" blue="0.68627450980000004" alpha="1" colorSpace="calibratedRGB"/>
+                                                    </switch>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstItem="USE-2U-8fl" firstAttribute="width" secondItem="ldD-sR-db5" secondAttribute="width" multiplier="0.904255" id="0La-Z6-nX9"/>
+                                    <constraint firstAttribute="trailing" secondItem="7Uu-mA-usx" secondAttribute="trailing" constant="35" id="14c-zP-yRV"/>
+                                    <constraint firstAttribute="trailing" secondItem="KhK-Oc-Tr3" secondAttribute="trailing" constant="30" id="44l-YW-KJK"/>
+                                    <constraint firstAttribute="trailing" secondItem="ldD-sR-db5" secondAttribute="trailing" constant="40" id="ET7-mZ-nBr"/>
+                                    <constraint firstItem="7Uu-mA-usx" firstAttribute="leading" secondItem="EjB-Mm-1Wc" secondAttribute="leading" constant="35" id="Itj-QU-2f2"/>
+                                    <constraint firstItem="KhK-Oc-Tr3" firstAttribute="top" secondItem="EjB-Mm-1Wc" secondAttribute="top" constant="40" id="MJw-sS-dDf"/>
+                                    <constraint firstAttribute="height" constant="386" id="QYa-Sw-pPz"/>
+                                    <constraint firstItem="KhK-Oc-Tr3" firstAttribute="leading" secondItem="EjB-Mm-1Wc" secondAttribute="leading" constant="30" id="Qui-69-RDG"/>
+                                    <constraint firstAttribute="bottom" secondItem="ldD-sR-db5" secondAttribute="bottom" constant="40" id="TkO-cS-lMW"/>
+                                    <constraint firstItem="USE-2U-8fl" firstAttribute="leading" secondItem="EjB-Mm-1Wc" secondAttribute="leading" constant="40" id="Vxz-bJ-DdH"/>
+                                    <constraint firstItem="ldD-sR-db5" firstAttribute="top" secondItem="7Uu-mA-usx" secondAttribute="bottom" constant="26.5" id="Yv3-YG-KH2"/>
+                                    <constraint firstItem="ldD-sR-db5" firstAttribute="leading" secondItem="USE-2U-8fl" secondAttribute="trailing" constant="20" id="egr-eh-Vo7"/>
+                                    <constraint firstAttribute="bottom" secondItem="USE-2U-8fl" secondAttribute="bottom" constant="40" id="eqN-hX-fL0"/>
+                                    <constraint firstItem="7Uu-mA-usx" firstAttribute="top" secondItem="KhK-Oc-Tr3" secondAttribute="bottom" constant="30" id="qmN-Gs-T5s"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="LKX-it-gDr"/>
+                        <color key="backgroundColor" white="0.50426529864875635" alpha="0.5" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="LKX-it-gDr" firstAttribute="trailing" secondItem="EjB-Mm-1Wc" secondAttribute="trailing" constant="42" id="GhD-mC-Xim"/>
+                            <constraint firstItem="EjB-Mm-1Wc" firstAttribute="leading" secondItem="LKX-it-gDr" secondAttribute="leading" constant="42" id="Qu1-nR-cmA"/>
+                            <constraint firstItem="EjB-Mm-1Wc" firstAttribute="centerY" secondItem="7Ha-rZ-9Rj" secondAttribute="centerY" id="yCK-hi-dwa"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="cancelBtn" destination="USE-2U-8fl" id="Z96-g0-aVA"/>
+                        <outlet property="cardView" destination="EjB-Mm-1Wc" id="zFe-rU-6ay"/>
+                        <outlet property="hourLabel" destination="s4I-VN-c5a" id="QfF-WE-WdB"/>
+                        <outlet property="hourSwitch" destination="6VQ-BC-QfN" id="7B2-YO-g6G"/>
+                        <outlet property="saveBtn" destination="ldD-sR-db5" id="tId-VX-Du0"/>
+                        <outlet property="threeHourLabel" destination="IXE-bN-NKf" id="i1f-DW-liH"/>
+                        <outlet property="threeSwitch" destination="q8W-MG-qMR" id="yaW-PR-3Rg"/>
+                        <outlet property="titleLabel" destination="KhK-Oc-Tr3" id="NYN-el-KAl"/>
+                        <outlet property="twentyFourHourLabel" destination="ujf-IA-Z4w" id="oEx-xm-0qS"/>
+                        <outlet property="twentyFourSwitch" destination="bhe-Yv-I6c" id="bit-iC-ewn"/>
+                        <outlet property="untilLabel" destination="N0d-Ga-RxA" id="NLL-xm-QQe"/>
+                        <outlet property="untilSwitch" destination="Ihk-z3-PFn" id="5vk-qd-coo"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="0an-L3-4uF" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1105.7971014492755" y="-190.17857142857142"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

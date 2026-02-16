@@ -1,0 +1,33 @@
+package com.example.synapse.ui.presentation.utils
+
+object Endpoints {
+    const val GetAllPeers = "User/GetListCollabByUserId"
+    const val GetBadges = "Param/GetListBadges"
+    const val ChangePassword = "Auth/ResetPassword"
+    const val ForgotPassword = "Auth/ForgetPassword"
+    const val GiftShop_GetListGiftFiltred = "GiftShop/GetListGiftFiltred"
+    const val GiftShop_DemandeGift = "GiftShop/DemandeGift"
+    const val GiftShop_GetListDemandeValiderByUserId = "GiftShop/GetListDemandeValiderByUserId"
+    const val Recognition_GetTopAppreciated = "Recognition/GetTopAppreciated"
+    const val Recognition_GetTopGenerous = "Recognition/GetTopGenerous"
+    const val User_GetListNotificationByUserId = "User/GetListNotificationByUserId"
+    const val Param_GetAllObjectif = "Param/GetAllObjectif"
+    const val Param_GetObjectifByIdCollab = "Param/GetObjectifByIdCollab"
+    const val Param_GetObjectifByIdManager = "Param/GetObjectifByIdManager"
+    const val Param_UpdateStatutObjectif = "Param/UpdateStatutObjectif"
+    const val Param_AddObjectif = "Param/AddObjectif"
+    const val Recognition_GetPointByUserId = "Recognition/GetPointByUserId"
+    const val Recognition_GetHistoricPoint = "Recognition/GetHistoricPoint"
+    const val Param_ReseatGivebalePoint = "Param/ReseatGivebalePoint"
+    const val Param_GetAllRecognitionType = "Param/GetAllRecognitionType"
+    const val Recognition_AddRecognition = "Recognition/AddRecognition"
+    const val Recognition_GetRecognitionFeed = "Recognition/GetRecognitionFeed"
+    const val Recognition_AddCommentOrLikRecognition = "Recognition/AddCommentOrLikRecognition"
+    const val User_GetAllUsers = "User/GetAllUsers"
+    const val Recognition_GetListRecentlyRecognized = "Recognition/GetListRecentlyRecognized"
+    const val Skill_GetAllSkill = "Skill/GetAllSkill"
+    const val Param_UpdateStatutTask = "Param/UpdateStatutTask"
+    const val User_UpdateUser = "User/UpdateUser"
+    const val User_UpdateStatutUser = "User/UpdateStatutUser"
+
+}

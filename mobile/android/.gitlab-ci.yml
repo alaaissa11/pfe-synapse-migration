@@ -1,0 +1,19 @@
+
+stages:
+- assembleDebug
+- upload_nexus
+
+
+assembleDebug:
+  extends: .assembleDebug
+upload_nexus:
+  extends: .upload_nexus
+
+  
+include:
+  - project: 'library/stages'
+    ref: master
+    file: 'gitlab/Android/assembleDebug.yaml'
+  - project: 'library/stages'
+    ref: master
+    file: 'gitlab/Android/upload_nexus.yaml'

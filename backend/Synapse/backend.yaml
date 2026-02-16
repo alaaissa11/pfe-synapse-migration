@@ -1,0 +1,67 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: synapse-api
+  namespace: ns1
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: synapse-api
+  template:
+    metadata:
+      labels:
+        app: synapse-api
+    spec:
+      containers:
+      - name: synapse-api
+        image: synapse-api:latest    # ← VOTRE IMAGE
+        imagePullPolicy: Never       # ← IMPORTANT
+        ports:
+        - containerPort: 80
+          name: http  # ⭐⭐⭐ NOM IMPORTANT POUR LE SERVICEMONITOR ⭐⭐⭐
+        env:
+        - name: ASPNETCORE_ENVIRONMENT
+          value: "Production"
+        - name: ConnectionStrings__DefaultConnection
+          value: "Host=postgresql-service.ns2.svc.cluster.local;Port=5432;Database=Synapse;Username=postgres;Password=0000"
+        - name: ConnectionStrings__SynapseContext
+          value: "Host=postgresql-service.ns2.svc.cluster.local;Port=5432;Database=Synapse;Username=postgres;Password=0000"
+        - name: ConnectionStrings__ReadConnection
+          value: "Host=postgresql-service.ns2.svc.cluster.local;Port=5432;Database=Synapse;Username=postgres;Password=0000"
+        - name: ConnectionStrings__WriteConnection
+          value: "Host=postgresql-service.ns2.svc.cluster.local;Port=5432;Database=Synapse;Username=postgres;Password=0000"
+        - name: ConnectionStrings__QueryConnection
+          value: "Host=postgresql-service.ns2.svc.cluster.local;Port=5432;Database=Synapse;Username=postgres;Password=0000"
+        - name: DataConnection__PG_HOST
+          value: "postgresql-service.ns2.svc.cluster.local"
+        - name: DataConnection__PG_DATABASE
+          value: "Synapse"
+        - name: DataConnection__PG_USERNAME
+          value: "postgres"
+        - name: DataConnection__PG_PASSWORD
+          value: "0000"
+        - name: PG_HOST
+          value: "postgresql-service.ns2.svc.cluster.local"
+        - name: PG_DATABASE
+          value: "Synapse"
+        - name: PG_USERNAME
+          value: "postgres"
+        - name: PG_PASSWORD
+          value: "0000"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: synapse-api
+  namespace: ns1
+  labels:
+    app: synapse-api
+spec:
+  selector:
+    app: synapse-api
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+      name: http

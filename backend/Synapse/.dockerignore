@@ -1,0 +1,14 @@
+.vs/
+bin/
+obj/
+.git/
+.DS_Store
+*.dockerignore
+Dockerfile*
+.dockerignore
+*.vsidx
+*.user
+*.suo
+**/.vs/
+**/bin/
+**/obj/

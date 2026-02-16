@@ -1,0 +1,274 @@
+/* 
+  Localizable.strings
+  Synapse
+
+  Created by macbook on 20/7/2022.
+  
+*/
+
+// Mark: Login
+"sign_in_title" = "Se connecter";
+"sign_in_sous_title" = "Entrez votre adresse e-mail et votre mot de passe pour continuer";
+"sign_in_button" = "Connexion";
+"error_message_email" = "L’adresse mail n'est pas valide";
+"error_message_password" = "Le mot de passe est obligatoire";
+"error_message_missing_fields" = "Un des champs est manquant";
+"error_message_error_sign_in" = "Veuillez vérifier votre adresse e-mail ou votre mot de passe";
+"forget_password_error" = "Veuillez vérifier votre adresse e-mail";
+"error_message_missing_field_email" = "Le champ adresse e-mail est manquant";
+"textField_password" = "Mot de passe";
+"forget_password_label" = "Mot de passe oublié !";
+"forget_password_title" = "Mot de passe oublié";
+"forget_password_sous_title" = "Entrez votre adresse e-mail";
+"forget_password_button" = "Envoyer";
+"Log_in_to_your_account_label" = "Connectez-vous à votre compte";
+"verification_code_sous—title" = "Entrez le code de vérification";
+"verification_code_button" = "Vérifier";
+"verification_code_text_field" = "Code de vérification";
+"verification_code_error" = "Code incorrect";
+"error_message_missing_code" = "Le champ code est manquant";
+"error_message_code" = "Veuillez entrer votre code de vérification";
+
+"new_password_title" = "Nouveau mot de passe";
+"new_password_sous_title" = "Votre mot de passe doit être sécurisé et contenir au moins 8 caractères";
+"textField_confirm_password" = "Confirmer le mot de passe";
+"new_password_error_message_matching" = "Désolé, vos mots de passe ne correspondent pas";
+"new_password_error_message" = "Minimum 8 caractères, dont au moins 1 lettre majuscule, 1 lettre minuscule, 1 chiffre et 1 caractère spécial";
+
+"popup_login_title" = "Le mot de passe a été modifié avec succès";
+"error_message_select" = "Veuillez sélectionner une entreprise";
+"error_converting_to_json" = "Error while converting data to json";
+"something_went_wrong" = "Oups! Something went wrong, please try again later";
+
+// tabBar
+
+"tab_home" = "Accueil";
+"tab_Recognition" = "Reconnaissance";
+"tab_More" = "Plus";
+"tab_LeadBoard" = "Leaderboard";
+
+// home
+"home_welcome" = "Bienvenue!";
+"home_card_have" = "Vous avez ";
+"home_card_give" = "points à offrir";
+"seeAllButton" = "Voir plus";
+"home_recognition" = "Dernières reconnaissances";
+"home_objectives" = "Objectifs en progression";
+"home_no_objectives" = "Vous n'avez pas d'objectifs pour le moment";
+"home_no_notification" = "Vous n'avez pas de notifications pour le moment";
+"home_details_btn" = "Détails";
+"home_addRecognition_btn" = "Reconnaitre un pair";
+"home_setGoal_btn" = "Assigner un objectif";
+
+// LeaderBoard
+"leaderBoard_Generous" = "Top Généreux";
+"LeaderBoard_appreciated" = "Top appréciés";
+
+
+// Filter
+"filter_this_month" = "Ce mois-ci";
+"filter_last_month" = "Dernier mois";
+"filter_last3_months" = "Les 3 derniers mois";
+"filter_this_week" = "Cette semaine";
+
+// More
+"more_settings" = "Paramètres";
+"more_giftShop" = "Boutique";
+"more_DevPer" = "Développement personnel";
+"more_log_out" = "Se déconnecter";
+"log_out_message" = "Vous êtes sûr de déconnecter pour l'instant ?";
+
+//button
+"yes_button" = "Oui";
+"no_button" = "Non";
+"cancel_button" = "Annuler";
+"save_button" = "Sauvegarder";
+"continue_button" = "Continuer";
+"confirm_button" = "Confirmer";
+"back_button" = "Retour";
+
+//giftshop
+"giftshop_units" = "unité restantes";
+"giftshop_days" = "restants";
+"giftshop_button" = "Acheter";
+"giftshop_title" = "Boutique";
+"giftshop_message" = "Êtes-vous sûr(e) de vouloir réclamer ce cadeau ?";
+
+//Settings
+"settings_label" = "Alerte des notifications";
+"settings_hour" = "heure";
+"settings_hours" = "heures";
+"settings_until" = "Jusqu'à modifications";
+"settings_Title" = "Désactiver les notifications";
+
+// profil
+"profil_pts_give" = "Points à offrir";
+"profil_pts_spend" = "Points à échanger";
+"profil_btn" = "échanger vos points";
+"profil_Title" = "Profil";
+//edit profil
+"Editprofil_fullName" = "Nom complet";
+"Editprofil_firstName" = "Prénom";
+"Editprofil_LastName" = "Nom";
+"Editprofil_function" = "Fonction";
+"Editprofil_error_firstName" = "Veuillez entrer votre prénom";
+"Editprofil_error_lastName" = "Veuillez entrer votre nom";
+"Editprofil_success_toast" = "le profil a été mis à jour avec succès";
+"editProfil_Title" = "Modifier le profil";
+"camera" = "Caméra";
+"gallerie" = "Gallerie";
+//notification
+"notification_recognition" = "Reconnaissance";
+"notification_gift" = "Cadeaux";
+"notification_like" = "Aimes";
+"notification_comment" = "Commentaires";
+"notification_challenges" = "Challenges";
+//Recognition
+"recognition_Title" = "Reconnaissance";
+"recognition_Sous_Title" = "Fil de reconnaissance";
+"recognition_Received" = "A reçu";
+"recognition_points_for" = "points pour son";
+"recognition_Comments" = "Commentaires";
+"recognition_Comment" = "Commentaire";
+"recognition_Likes" = "Aimes";
+"recognition_Like" = "Aime";
+"recognition_and" = "et";
+"recognition_others" = "autres";
+"recognition_other" = "autre";
+"recognition_from" = "de la part de";
+"recognition_preview" = "Aperçu";
+"recognition_addComment" = "Écrire un commentaire...";
+
+
+// Add Recognition
+"addRecognition_Recognize_peer" = "Reconnaitre un pair";
+"addRecognition_type" = "Types de reconnaissance";
+"addRecognition_points" = "Les points à offrir (Vous avez ";
+"addRecognition_pointsLeft" = " points)";
+"addRecognition_upload" = "Télécharger une image (optionnel)";
+"addRecognition_upload_btn" = "Télécharger";
+"addRecognition_comment" = "Commentaire ( optionnel )";
+"addRecognition_Add_comment" = "Ajouter un commentaire";
+"addRecognition_visibilty" = "Publication publique";
+"addRecognition_Recent" = "Récemment reconnu";
+"addRecognition_reset" = "Réinitialiser";
+"addRecognition_Choose_peer" = "Choisir un pair";
+"addRecognition_toast" = "Reconnaissance ajoutée avec succès";
+"addRecognition_error_point" = "Les points doivent être positifs";
+"addRecognition_error_solde_point" = "Vous n'avez pas assez de points";
+"addRecognition_error_peer" = "Veuillez sélectionner un pair";
+ "addRecognition_error_type" = "Veuillez sélectionner un type de reconnaissance";
+"addRecognition_show_preview" = "Afficher l'aperçu";
+"addRecognition_dont_show_preview" = "Ne pas afficher l'aperçu";
+"addRecognition_not_visible" = "Pas visible par tous";
+"addRecognition_visible" = "Visible par tous";
+"addRecognition_error" = "Erreur en ajoutant la reconnaissance";
+// historique
+"history_Title" = "Historique";
+"history_Gifts" = "Cadeaux";
+"history_Period" = "Période";
+"history_receivedPoints" = "Points reçus";
+"history_sentPoints" = "Points envoyés";
+"history_received_message" = "Vous avez reçu des points de la part de";
+"history_sent_message" = "Vous avez offert des points à";
+"history_gift_title" = "Cadeau échangé";
+"history_gift_message" = "Vous avez échangé vos points par";
+"history_all_type" = "Tous";
+"history_sent_type" = "Envoyé";
+"history_received_type" = "Reçu";
+
+//Goals
+"goals_Title" = "Objectifs";
+"goals_myTeam" = "Les objectifs de mon équipe";
+"goals_myGoals" = "Mes objectifs";
+"goals_inProgress" = "En cours";
+"goals_done" = "Terminé";
+"goals_all" = "Tout";
+"goals_by" = "Par : ";
+
+// details
+"details_goals_manager" = "Responsable";
+"details_goals_note" = "Remarque";
+"details_goals_tasks" = "Tâches";
+"details_goals_comment" = "Commentaire (facultatif)";
+"details_goals_add_comment" = "Ajouter un commentaire";
+"details_goals_submit_btn" = "Soumettre";
+"details_goals_done_btn" = "Terminer";
+"details_goals_complete_btn" = "Compléter";
+"details_goals_collab" = "Collaborateur";
+"details_goals_endObj_btn" = "Fin de l'objectif";
+"details_goals_popup" = "Etes-vous sûr(e) de clôturer cet objectif ?";
+"details_goals_popup_question" = "voulez-vous contribuer aux prix attribués à cet objectif ?";
+"details_goals_Toast_task" = "Tâche soumise avec succès";
+"details_goals_Toast_Goal" = "Objectif clôturé avec succès";
+"no_note" = "Pas de note";
+"points" = "Points";
+"date" = "Date";
+"description" = "Description";
+"bagde" = "Badge";
+"no_comments" = "Aucun commentaire pour le moment";
+
+// set a Goal
+"set_goal_title" = "Assigner un objectif";
+"set_goal_select_collab" = "Sélectionner un collaborateur";
+"set_goal_search" = "Recherche";
+"set_goal_Name_Goal" = "Nom de l'objectif";
+"set_goal_skill" = "Compétences à améliorer";
+"set_goal_date_title" = "Date d'échéance";
+"set_goal_add_date" = "Ajouter une date";
+"set_goal_note" = "Remarque (facultatif)";
+"set_goal_addNote" = "Remarque";
+"set_goal_error_name" = "Veuillez entrer le nom de l'objectif";
+"set_goal_toast" = "Objectif ajouté avec succès";
+"set_goal_error_collab" = "Veuillez sélectionner un collaborateur";
+"set_goal_error_task" = "Veuillez choisir tâches";
+"set_goal_error_date" = "Veuillez indiquer la date limite";
+
+//company
+"company_title" = "Entreprise";
+"company_sous_title" = "Choisissez votre entreprise pour continuer";
+"company_btn" = "Suivant";
+
+
+
+//onBoarding
+"next_btn" = "suivant";
+"skip_btn" = "passer";
+"started_btn" = "Commencez";
+"onboarding_Recognition" = "Reconnaissance";
+"onboarding_title1" = " au travail !";
+
+"onboarding_sous_title1" = "La reconnaissance ";
+"onboarding_sous_title1_2" = "est le fait de saluer le personnel d'une entreprise pour ";
+"onboarding_sous_title1_3" = "ses performances exceptionnelles ! ";
+"onboarding_sous_title1_4" = "Avec Synapse, vous pouvez être  ";
+"onboarding_sous_title1_5" = "récompensé ";
+"onboarding_sous_title1_6" = "par vos pairs grâce à ";
+"onboarding_sous_title1_7" = "sa fonction de reconnaissance ";
+"onboarding_sous_title1_8" = "entre pairs,";
+
+
+"onboarding_title21" = "Améliorez les compétences de votre ";
+"onboarding_title22" = "équipe !";
+
+"onboarding_sous_title2_1" = "Grâce à la fonctionnalité de ";
+"onboarding_sous_title2_2" = "développement personnel ";
+"onboarding_sous_title2_3" = "Synapse vous aidera à assurer une meilleure valorisation des ";
+"onboarding_sous_title2_4" = "compétences ";
+"onboarding_sous_title2_5" = "pour votre performance ";
+"onboarding_sous_title2_6" = "tet celle de votre équipe !";
+
+
+
+"onboarding_title3" = "boutique de cadeaux !";
+"onboarding_sous_title3_1" = "Une ";
+"onboarding_sous_title3_2" = "boutique de cadeaux ";
+"onboarding_sous_title3_3" = "sera à votre disposition pour ";
+"onboarding_sous_title3_4" = "échanger vos points Jackpot ";
+"onboarding_sous_title3_5" = " et profiter de superbes ";
+"onboarding_sous_title3_6" = "cadeaux proposés";
+"onboarding_sous_title3_7" = "!";
+
+//DetailsGoalManagerView
+"end_goal" = "Fin objectif";
+"comment_optionnal" = "Commentaire (optionnel)";

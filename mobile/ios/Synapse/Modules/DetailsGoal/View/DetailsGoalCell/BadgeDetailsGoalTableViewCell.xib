@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19519"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="geoma-regular-demo.ttf">
+            <string>GeomaRegularDemo</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="BadgeDetailsGoalTableViewCell" customModule="Synapse" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="110"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="110"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="X55-dv-Bkf">
+                        <rect key="frame" x="25" y="10" width="90" height="90"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Sma-g2-yc2">
+                                <rect key="frame" x="16" y="12" width="58" height="46"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="58" id="9ee-TV-HPy"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="NJx-al-o6j">
+                                <rect key="frame" x="10" y="61" width="70" height="14"/>
+                                <fontDescription key="fontDescription" name="GeomaRegularDemo" family="Geoma Regular Demo" pointSize="12"/>
+                                <color key="textColor" red="0.11372549019607843" green="0.39215686274509803" blue="0.8784313725490196" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="NJx-al-o6j" firstAttribute="leading" secondItem="X55-dv-Bkf" secondAttribute="leading" constant="10" id="1DT-Vj-DWM"/>
+                            <constraint firstItem="NJx-al-o6j" firstAttribute="top" secondItem="Sma-g2-yc2" secondAttribute="bottom" constant="3" id="296-Mn-uAp"/>
+                            <constraint firstItem="Sma-g2-yc2" firstAttribute="top" secondItem="X55-dv-Bkf" secondAttribute="top" constant="12" id="Crl-64-BLB"/>
+                            <constraint firstItem="Sma-g2-yc2" firstAttribute="centerX" secondItem="X55-dv-Bkf" secondAttribute="centerX" id="Ggc-ey-7Zo"/>
+                            <constraint firstAttribute="trailing" secondItem="NJx-al-o6j" secondAttribute="trailing" constant="10" id="IMp-z6-4gS"/>
+                            <constraint firstAttribute="height" constant="90" id="PXU-M2-ute"/>
+                            <constraint firstAttribute="width" constant="90" id="W4h-3I-esf"/>
+                            <constraint firstAttribute="bottom" secondItem="NJx-al-o6j" secondAttribute="bottom" constant="15" id="j6a-kL-VV1"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="X55-dv-Bkf" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="RAG-Dy-5Wu"/>
+                    <constraint firstItem="X55-dv-Bkf" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="25" id="Uq1-Hi-k45"/>
+                    <constraint firstAttribute="bottom" secondItem="X55-dv-Bkf" secondAttribute="bottom" constant="10" id="dtZ-5M-B7b"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="cardView" destination="X55-dv-Bkf" id="2Fp-cC-1QO"/>
+                <outlet property="iconImageView" destination="Sma-g2-yc2" id="Vhz-3C-FND"/>
+                <outlet property="iconNameLabel" destination="NJx-al-o6j" id="whV-eT-BKJ"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="113.83928571428571"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

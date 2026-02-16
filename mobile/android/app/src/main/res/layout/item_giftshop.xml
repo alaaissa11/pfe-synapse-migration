@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="114dp">
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/card_gift"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="10dp"
+        android:layout_weight="0.5"
+        android:clickable="true"
+        android:focusable="true"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="2dp"
+        app:cardUseCompatPadding="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:strokeWidth="0dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/card_peer_constraint22"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/white">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/imageViewProfilwxc"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="20dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/icon_pathe"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:shapeAppearance="@style/ShapeAppearanceOverlay.App.CornerSize50Percent" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/boutique"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="20dp"
+                android:ellipsize="end"
+                android:maxLength="18"
+                android:maxLines="2"
+                android:text="Pathé"
+                android:textAppearance="@style/white_small_geoma_regular_text"
+                android:textColor="@color/black"
+                app:layout_constraintEnd_toStartOf="@+id/quantite"
+                app:layout_constraintStart_toEndOf="@+id/imageViewProfilwxc"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/nom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="30dp"
+                android:text=""
+                android:textAppearance="@style/white_small_geoma_regular_text"
+                android:textColor="@color/main_secondary"
+                android:textSize="10sp"
+                app:layout_constraintStart_toEndOf="@+id/imageViewProfilwxc"
+                app:layout_constraintTop_toBottomOf="@+id/boutique" />
+
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/bouton_profil"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-16dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="4dp"
+                android:backgroundTint="@color/main_secondary"
+                android:insetTop="12dp"
+                android:insetBottom="12dp"
+                android:text="@string/redeem"
+                android:textAppearance="@style/white_small_geoma_light_text"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                app:cornerRadius="4dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/imageViewProfilwxc"
+                app:rippleColor="@color/grey_400"
+                app:strokeColor="@color/white"
+                app:strokeWidth="0dp" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/nbr_unites"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="20dp"
+                android:text="@string/remaining_units"
+                android:textAppearance="@style/white_small_geoma_regular_text"
+                android:textColor="@color/black"
+                android:textSize="10sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/quantite" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/quantite"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                android:textAppearance="@style/white_small_geoma_regular_text"
+                android:textColor="@color/main_primary"
+                android:textSize="10sp"
+                app:layout_constraintEnd_toStartOf="@+id/nbr_unites"
+                app:layout_constraintTop_toTopOf="@+id/boutique" />
+
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/jour_restant"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="20dp"
+                android:text="@string/days_left"
+                android:textAppearance="@style/white_small_geoma_regular_text"
+                android:textColor="@color/black"
+                android:textSize="10sp"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/nbr_unites" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/jour"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="20dp"
+                android:textAppearance="@style/white_small_geoma_regular_text"
+                android:textColor="@color/main_primary"
+                android:textSize="10sp"
+                app:layout_constraintEnd_toStartOf="@+id/jour_restant"
+                app:layout_constraintTop_toBottomOf="@+id/quantite" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/textnbrTasks"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:elevation="20dp"
+                android:textAppearance="@style/black_large_geoma_regular_text"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                app:layout_constraintBottom_toBottomOf="@+id/progress"
+                app:layout_constraintEnd_toEndOf="@+id/progress"
+                app:layout_constraintStart_toStartOf="@+id/progress"
+                app:layout_constraintTop_toTopOf="@+id/progress" />
+
+            <ProgressBar
+                android:id="@+id/progress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp"
+                android:layout_height="20dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginEnd="6dp"
+                android:progressDrawable="@drawable/custom_progress_bg"
+                app:layout_constraintEnd_toStartOf="@+id/bouton_profil"
+                app:layout_constraintStart_toEndOf="@+id/imageViewProfilwxc"
+                app:layout_constraintTop_toBottomOf="@+id/imageViewProfilwxc" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

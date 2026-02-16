@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="wizard_title_text">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:fontFamily">@font/geoma_regular_demo</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:freezesText">true</item>
+    </style>
+
+    <style name="wizard_description_text">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:fontFamily">@font/geoma_light_demo</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:freezesText">true</item>
+    </style>
+
+    <style name="wizard_skip_text">
+        <item name="android:textColor">@color/main_secondary</item>
+        <item name="android:fontFamily">@font/geoma_regular_demo</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:freezesText">true</item>
+    </style>
+
+    <style name="dialog_preview_title_text">
+        <item name="android:textColor">@color/main_secondary</item>
+        <item name="android:fontFamily">@font/geoma_regular_demo</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:freezesText">true</item>
+    </style>
+
+    <style name="black_large_geoma_regular_text">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:fontFamily">@font/geoma_regular_demo</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:freezesText">true</item>
+    </style>
+
+    <style name="black_small_arial_regular_text">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:freezesText">true</item>
+    </style>
+
+    <style name="black_medium_geoma_regular_text">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/geoma_regular_demo</item>
+        <item name="android:freezesText">true</item>
+    </style>
+
+    <style name="white_meduim_geoma_regular_text">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:fontFamily">@font/geoma_regular_demo</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:freezesText">true</item>
+    </style>
+
+    <style name="white_small_geoma_regular_text">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:fontFamily">@font/geoma_regular_demo</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="white_small_geoma_light_text">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:fontFamily">@font/geoma_light_demo</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:freezesText">true</item>
+    </style>
+
+    <style name="title_active_white_small_geoma_light_text">
+        <item name="android:textColor">@color/main_secondary</item>
+        <item name="android:fontFamily">@font/geoma_light_demo</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:freezesText">true</item>
+    </style>
+
+    <style name="title_inactive_white_small_geoma_light_text">
+        <item name="android:textColor">#979797</item>
+        <item name="android:fontFamily">@font/geoma_light_demo</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:freezesText">true</item>
+    </style>
+
+    <style name="tab_style">
+        <item name="android:textColor">@color/deep_green</item>
+        <item name="android:fontFamily">@font/geoma_regular_demo</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:freezesText">true</item>
+    </style>
+
+    <style name="AppBottomSheetDialogThemeTransparent"
+        parent="Theme.Design.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/AppModalStyleTransparent</item>
+    </style>
+    <style name="AppModalStyleTransparent" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+
+
+</resources>

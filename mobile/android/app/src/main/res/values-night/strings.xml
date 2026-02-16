@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="log_to_your_account">Log to your account</string>
+    <string name="welcome">Welcome</string>
+    <string name="you_have">You have</string>
+    <string name="pts">pts</string>
+</resources>

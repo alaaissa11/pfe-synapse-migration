@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "synapse-production",
+  "private_key_id": "1ea5d2cb1da68858aac686d7b074d5cb743ea103",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDV3GVcaTsIO61Y\nmVRPlCep7LsEZ09E8pIyP6zXF85A14g1XJpSboOm6Mhb+cv+2Fnoq3L+Qtowlrk0\nSlc9u8YtBhWLroau7oAd7YQCTieGFAd3DkwMi/OlKyiyLNPINSwSRDBPplAwsZmt\ngr0R+l9YvSd3skz0Omh0TarP64E3lOQnzHcS/Tw8TbI+fOL82eY3bx94By1cQdjy\nIADv69LO8EYo4zkV9W5bbiAGQXrdpMyI6u+fv7OwNzkbthGQHmLhxuWPe0iVzjTw\ndPfvdOhL6bPI7z/kieKWEEnctn2xWPGteMkOkgdV2HzlDrjasQPIImPhp4n774iI\n8WmQ1tU5AgMBAAECggEAE50PdL636cTjXIVPbK73RkfOTRSWegnPK6mYVe+6fEro\nFJDGHHpDO7sMqRbLRTedY0/aD4SdEyi3mpqYzrIadkWhEzrx4jhAar4+RaHaURsk\nJiCbC+mH8mV3aYPf9nQd8xzq21sy7oxTPk0Hvw7Z0L8kT/97vEhhDQ2UdVYxdyHX\nFdxH1MJ6GYbp5v5MudKzgqvGQgAWrRNY6Wc12OjXDrOKekfNIJapm7bFfqcm+iY7\nLQL/fNZFrl+30v49VmBGZJmOrDYrmlMMJspb3snLzRT3JA7S6BVlU1qc71OBA1QC\nTbAtN05Fr+xzcuUTeUe4YZnMxId+GlZFdY1JvHCoaQKBgQD7QNF3dzvq015l9mj8\nPXRmq6V8kJY+5boXhu+ilB4yr8cqXIQnMKK5GYuS5qcc/3+kr4QmXkf7o15huKep\n7FkT/RZjWx/2kHfFuEobHwlOKAl+KMXIX/BgJZaqxWq3QfFM7oOa+xkopuFL8zzK\nguJqWMr7qW7/O2YY6aqvcI1mNQKBgQDZ5rsJyUXkWkLd4v99ijO3EgEt9Ka3xIlq\nzARWxahxpuXDRzdrqdSw2rXtV6BuNdVd42c7wBqya/sZKVdZ4KbCFs0ecTpBaP8v\nfLgR5iKd30UUVsGFtIC+/qZ1aszr3Aj/i0BxwXYk7ktQ6qRn19odGEaA7inSH1ow\nUQYlJoKDdQKBgQCvLBXecOb5Zbye4hl4I3CQVIPgQP4/g/MmjBFvDE2xkRQO2Mna\nePI6kzDYjq9cbFYV/7jm9zzAmLoo75EVy46ffQiq5NF4GmknFMG1/wGB2DAmIU8j\n0J/KqOpOza0Fb5hIxtJCr2ZvDUpupXtwxagN9TIwG4UjtcoM/HzgLFypMQKBgQDI\nl5I5WRNBOyJxNyXxwMcI0cdKMf1EEOZb7UJVSxJcxcKf+TB4qVgGEuEFg/RJYL9x\n9gSzyY4KEEOQjzE9qQR6ihj73Eo/qtO4OH0O5Sea482pApCWcGtQ6AX+83l/6whR\njzSdQ/Zp2wB0lf0RJ3E/9Xf5+sV/DKOu9PfOPVxKfQKBgCiN9VLxsJRZLfM7jRvh\nIJyBblvuFzqJI1C2EYBOLYBtYVpUCIw8CGZ2D0R0r2Ea6En4GAk/OaTJobcnghKU\n19lIgaI0GLa4lH/w5URkkKFGICUk6Pt9qbn2VnAZJdSfpSkKL4OylOljG/Rf/cYk\nDfzppWRgFD/xbBbQqXc8KZGd\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-koplh@synapse-production.iam.gserviceaccount.com",
+  "client_id": "104709908662311658629",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-koplh%40synapse-production.iam.gserviceaccount.com"
+}

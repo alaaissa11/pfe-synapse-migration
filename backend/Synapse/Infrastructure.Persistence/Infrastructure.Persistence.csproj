@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net5.0</TargetFramework>
+	  <AssemblyName>Infrastructure.Persistence</AssemblyName>
+	  <RootNamespace>Infrastructure.Persistence</RootNamespace>
+  </PropertyGroup>
+	<ItemGroup>
+		<Compile Remove="EntityConfigurations\**" />
+		<EmbeddedResource Remove="EntityConfigurations\**" />
+		<None Remove="EntityConfigurations\**" />
+	</ItemGroup>
+	<ItemGroup>
+	  <PackageReference Include="Hangfire" Version="1.7.30" />
+	  <PackageReference Include="Hangfire.PostgreSql" Version="1.8.6" />
+	  <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="5.0.5" />
+	</ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Application.Persistence\Application.Persistence.csproj" />
+    <ProjectReference Include="..\Domain\Domain.csproj" />
+  </ItemGroup>
+
+</Project>

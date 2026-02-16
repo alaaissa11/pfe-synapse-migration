@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="geoma-demo.light-demo.otf">
+            <string>GeomaLightDemo</string>
+        </array>
+        <array key="geoma-regular-demo.ttf">
+            <string>GeomaRegularDemo</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="OnboardingPage2CollectionViewCell" customModule="Synapse" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="288" height="686"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="288" height="686"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="onboardingGoal" translatesAutoresizingMaskIntoConstraints="NO" id="O8z-Tv-7oH">
+                        <rect key="frame" x="30" y="80" width="228" height="250"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="250" id="mIQ-46-Je7"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="3" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="xxK-r4-0wr">
+                        <rect key="frame" x="30" y="370" width="228" height="0.0"/>
+                        <fontDescription key="fontDescription" name="GeomaRegularDemo" family="Geoma Regular Demo" pointSize="32"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" lineBreakMode="tailTruncation" numberOfLines="8" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sh0-Y9-76E">
+                        <rect key="frame" x="30" y="410" width="228" height="0.0"/>
+                        <fontDescription key="fontDescription" name="GeomaLightDemo" family="Geoma Light Demo" pointSize="16"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="O8z-Tv-7oH" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="80" id="8md-89-v9T"/>
+                <constraint firstItem="xxK-r4-0wr" firstAttribute="top" secondItem="O8z-Tv-7oH" secondAttribute="bottom" constant="40" id="EJ7-ra-xUH"/>
+                <constraint firstItem="xxK-r4-0wr" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="30" id="JXA-0c-BkO"/>
+                <constraint firstItem="O8z-Tv-7oH" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="30" id="Kbm-dY-Svj"/>
+                <constraint firstAttribute="trailing" secondItem="O8z-Tv-7oH" secondAttribute="trailing" constant="30" id="NVe-lc-FbB"/>
+                <constraint firstAttribute="trailing" secondItem="xxK-r4-0wr" secondAttribute="trailing" constant="30" id="Rb8-Re-rtR"/>
+                <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="sh0-Y9-76E" secondAttribute="bottom" constant="5" id="Yf8-oz-TY7"/>
+                <constraint firstItem="sh0-Y9-76E" firstAttribute="top" secondItem="xxK-r4-0wr" secondAttribute="bottom" constant="40" id="lZ5-cq-uQf"/>
+                <constraint firstItem="sh0-Y9-76E" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="30" id="qlF-5d-7f5"/>
+                <constraint firstAttribute="trailing" secondItem="sh0-Y9-76E" secondAttribute="trailing" constant="30" id="xjw-S6-7Y4"/>
+            </constraints>
+            <size key="customSize" width="288" height="686"/>
+            <connections>
+                <outlet property="descriptionLabel" destination="sh0-Y9-76E" id="Ozv-J4-oPe"/>
+                <outlet property="titleLabel" destination="xxK-r4-0wr" id="TJ1-2o-zxU"/>
+            </connections>
+            <point key="canvasLocation" x="278.26086956521743" y="253.79464285714283"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="onboardingGoal" width="405" height="301.5"/>
+    </resources>
+</document>

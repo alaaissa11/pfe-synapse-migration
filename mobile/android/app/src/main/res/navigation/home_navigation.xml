@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@+id/home_navigation"
+    app:startDestination="@id/homeFragment"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.settings.SettingsFragment"
+        android:label="SettingsFragment">
+        <action
+            android:id="@+id/action_settingsFragment_to_listofGoalsForManager"
+            app:destination="@id/listofGoalsForManager" />
+        <action
+            android:id="@+id/action_settingsFragment_to_listGoalsCollabFragment2"
+            app:destination="@id/listGoalsCollabFragment2" />
+        <action
+            android:id="@+id/action_settingsFragment_to_fragmentNotifSettings"
+            app:destination="@id/fragmentNotifSettings" />
+    </fragment>
+    <fragment
+        android:id="@+id/recognitionFragmentTab"
+        android:name="com.example.synapse.ui.presentation.fragments.recognition.RecognitionFragmentTab"
+        android:label="RecognitionFragment">
+        <action
+            android:id="@+id/action_recognitionFragment_to_recognitionStepOneFragment"
+            app:destination="@id/recognitionStepOneFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/recognitionFragmentHome"
+        android:name="com.example.synapse.ui.presentation.fragments.recognition.RecognitionFragmentHome"
+        android:label="RecognitionFragmentHome">
+
+        <action
+            android:id="@+id/action_recognitionFragment_to_recognitionStepOneFragment"
+            app:destination="@id/recognitionStepOneFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/notificationsFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.notifications.NotificationsFragment"
+        android:label="NotificationsFragment" />
+    <fragment
+        android:id="@+id/profilFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.profil.ProfilFragment"
+        android:label="ProfilFragment">
+        <action
+            android:id="@+id/action_profilFragment_to_editProfilFragment2"
+            app:destination="@id/editProfilFragment2" />
+    </fragment>
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.home.HomeFragment"
+        android:label="HomeFragment">
+        <action
+            android:id="@+id/action_homeFragment_to_recognitionFragment"
+            app:destination="@id/recognitionFragmentHome" />
+        <action
+            android:id="@+id/action_homeFragment_to_notificationsFragment"
+            app:destination="@id/notificationsFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_profilFragment"
+            app:destination="@id/profilFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_recognitionStepOneFragment"
+            app:destination="@id/recognitionStepOneFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_listGoalsCollabFragment2"
+            app:destination="@id/listGoalsCollabFragment2" />
+        <action
+            android:id="@+id/action_homeFragment_to_listofGoalsForManager"
+            app:destination="@id/listofGoalsForManager" />
+        <action
+            android:id="@+id/action_homeFragment_to_setAGoalCollaboratorSelector"
+            app:destination="@id/setAGoalCollaboratorSelector" />
+    </fragment>
+    <fragment
+        android:id="@+id/recognitionPreviewFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.recognition.RecognitionPreviewFragment"
+        android:label="RecognitionPreviewFragment">
+        <argument
+            android:name="addRecognitionRequest"
+            app:argType="com.example.domain.recognition.model.dto.AddRecognitionRequest" />
+        <argument
+            android:name="selectedPeers"
+            app:argType="com.example.synapse.ui.presentation.fragments.recognition.Peer[]" />
+        <action
+            android:id="@+id/action_recognitionPreviewFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+        <argument
+            android:name="recognitionType"
+            app:argType="string"
+            app:nullable="true" />
+    </fragment>
+    <fragment
+        android:id="@+id/recognitionStepTwoFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.recognition.RecognitionStepTwoFragment"
+        android:label="RecognitionStepTwoFragment">
+        <argument
+            android:name="selectedPeers"
+            app:argType="com.example.synapse.ui.presentation.fragments.recognition.Peer[]" />
+        <action
+            android:id="@+id/action_recognitionStepTwoFragment_to_recognitionPreviewFragment"
+            app:destination="@id/recognitionPreviewFragment" />
+        <action
+            android:id="@+id/action_recognitionStepTwoFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/recognitionStepOneFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.recognition.RecognitionStepOneFragment"
+        android:label="RecognitionStepOneFragment">
+        <action
+            android:id="@+id/action_recognitionStepOneFragment_to_recognitionStepTwoFragment"
+            app:destination="@id/recognitionStepTwoFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/editProfilFragment2"
+        android:name="com.example.synapse.ui.presentation.fragments.profil.EditProfilFragment"
+        android:label="EditProfilFragment" />
+    <fragment
+        android:id="@+id/listGoalsCollabFragment2"
+        android:name="com.example.synapse.ui.presentation.fragments.goals.collaborateur.ListGoalsCollabFragment"
+        android:label="ListGoalsCollabFragment">
+        <action
+            android:id="@+id/action_listGoalsCollabFragment2_to_detailsGoalsCollabFragment"
+            app:destination="@id/detailsGoalsCollabFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/detailsGoalsCollabFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.goals.collaborateur.DetailsGoalsCollabFragment"
+        android:label="DetailsGoalsCollabFragment">
+        <argument
+            android:name="objectif"
+            app:argType="com.example.domain.objectives.model.Objective" />
+    </fragment>
+    <fragment
+        android:id="@+id/listofGoalsForManager"
+        android:name="com.example.synapse.ui.presentation.fragments.goals.manager.ListofGoalsForManagerFragment"
+        android:label="ListofGoalsForManager">
+        <action
+            android:id="@+id/action_listofGoalsForManager_to_detailsGoalsCollabFragment"
+            app:destination="@id/detailsGoalsCollabFragment" />
+        <action
+            android:id="@+id/action_listofGoalsForManager_to_detailsGoalsManagerFragment"
+            app:destination="@id/detailsGoalsManagerFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/detailsGoalsManagerFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.goals.manager.DetailsGoalsManagerFragment"
+        android:label="DetailsGoalsManagerFragment">
+        <argument
+            android:name="objectif"
+            app:argType="com.example.domain.objectives.model.Objective" />
+    </fragment>
+    <action
+        android:id="@+id/action_global_SigninForgetPasswordnavigation"
+        app:destination="@id/SigninForgetPasswordnavigation" />
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.history.HistoryFragment"
+        android:label="fragment_history"
+        tools:layout="@layout/fragment_history" />
+    <fragment
+        android:id="@+id/leaderboardFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.leaderboard.LeaderboardFragment"
+        android:label="LeaderboardFragment">
+        <action
+            android:id="@+id/action_leaderboardFragment_to_leaderBoardTopAppreciatedFragment2"
+            app:destination="@id/leaderBoardTopAppreciatedFragment2" />
+        <action
+            android:id="@+id/action_leaderboardFragment_to_leaderBoardTopGenerousFragment"
+            app:destination="@id/leaderBoardTopGenerousFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/leaderBoardTopAppreciatedFragment2"
+        android:name="com.example.synapse.ui.presentation.fragments.leaderboard.LeaderBoardTopAppreciatedFragment"
+        android:label="LeaderBoardTopAppreciatedFragment" />
+    <fragment
+        android:id="@+id/leaderBoardTopGenerousFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.leaderboard.LeaderBoardTopGenerousFragment"
+        android:label="LeaderBoardTopGenerousFragment" />
+    <fragment
+        android:id="@+id/giftShopFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.giftshop.GiftShopFragment"
+        android:label="GiftShopFragment">
+        <action
+            android:id="@+id/action_giftShopFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragmentNotifSettings"
+        android:name="com.example.synapse.ui.presentation.fragments.settings.FragmentNotifSettings"
+        android:label="FragmentNotifSettings" />
+    <fragment
+        android:id="@+id/setAGoalFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.goals.manager.SetAGoalFragment"
+        android:label="SetAGoalFragment" >
+        <argument
+            android:name="selected_collaborator"
+            app:argType="com.example.synapse.ui.presentation.fragments.recognition.Peer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/setAGoalCollaboratorSelector"
+        android:name="com.example.synapse.ui.presentation.fragments.goals.manager.SetAGoalCollaboratorSelector"
+        android:label="SetAGoalCollaboratorSelector">
+        <action
+            android:id="@+id/action_setAGoalCollaboratorSelector_to_setAGoalFragment"
+            app:destination="@id/setAGoalFragment" />
+    </fragment>
+
+</navigation>

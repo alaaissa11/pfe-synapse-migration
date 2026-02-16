@@ -1,0 +1,17 @@
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: synapse-api-monitor
+  namespace: monitoring
+  labels:
+    release: prometheus  # ⭐⭐⭐ IMPORTANT POUR LA DÉCOUVERTE ⭐⭐⭐
+spec:
+  selector:
+    matchLabels:
+      app: synapse-api  # ⭐⭐⭐ DOIT MATCHER AVEC LE SERVICE ⭐⭐⭐
+  endpoints:
+  - port: http  # ⭐⭐⭐ DOIT MATCHER AVEC LE NOM DU PORT ⭐⭐⭐
+    interval: 30s
+    path: /metrics
+    scheme: http
+    scrapeTimeout: 10s

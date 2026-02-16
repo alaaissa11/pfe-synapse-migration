@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="5e4df0a82c7c46919b9105fc9862fde8" Name="Diagram1" ZoomLevel="83" >
+        <EntityTypeShape EntityType="SynpasContextModel.UserAuth" PointX="0.5" PointY="3.5" Width="2.125" />
+        <EntityTypeShape EntityType="SynpasContextModel.UserForgetPassword" PointX="0.5" PointY="0.875" Width="1.5" />
+        <EntityTypeShape EntityType="SynpasContextModel.Point" PointX="3.25" PointY="5.5" Width="1.5" FillColor="Red" />
+        <EntityTypeShape EntityType="SynpasContextModel.Task" PointX="5.5" PointY="11.25" Width="2.625" />
+        <EntityTypeShape EntityType="SynpasContextModel.CollectedPoint" PointX="2.75" PointY="9" Width="2.25" FillColor="Red" />
+        <EntityTypeShape EntityType="SynpasContextModel.File" PointX="16" PointY="4.375" Width="1.5" FillColor="128, 255, 128" />
+        <EntityTypeShape EntityType="SynpasContextModel.Users" PointX="5.5" PointY="0.5" Width="1.5" />
+        <EntityTypeShape EntityType="SynpasContextModel.GiftedPoint" PointX="0.5" PointY="9.125" Width="1.5" FillColor="Red" />
+        <AssociationConnector Association="SynpasContextModel.UserForgetPasswordUsers1" />
+        <AssociationConnector Association="SynpasContextModel.UserAuthUsers" />
+        <AssociationConnector Association="SynpasContextModel.UserAuthUserForgetPassword" />
+        <AssociationConnector Association="SynpasContextModel.PointUsers" />
+        <AssociationConnector Association="SynpasContextModel.UsersUsers" />
+        <AssociationConnector Association="SynpasContextModel.GiftedPointPoint" />
+        <EntityTypeShape EntityType="SynpasContextModel.Notification" Width="1.5" PointX="11.375" PointY="9.875" />
+        <AssociationConnector Association="SynpasContextModel.NotificationUsers" />
+        <EntityTypeShape EntityType="SynpasContextModel.Recognition" Width="1.5" PointX="7.625" PointY="3.875" FillColor="128, 255, 128" />
+        <AssociationConnector Association="SynpasContextModel.RecognitionUsers" />
+        <AssociationConnector Association="SynpasContextModel.FileRecognition" />
+        <EntityTypeShape EntityType="SynpasContextModel.RecognitionEvent" Width="1.5" PointX="11.375" PointY="3.5" FillColor="128, 255, 128" />
+        <AssociationConnector Association="SynpasContextModel.RecognitionEventRecognition" />
+        <EntityTypeShape EntityType="SynpasContextModel.EventType" Width="1.5" PointX="13.75" PointY="3.625" FillColor="128, 255, 128" />
+        <EntityTypeShape EntityType="SynpasContextModel.RecognitionType" Width="1.5" PointX="9.125" PointY="7.125" FillColor="128, 255, 128" />
+        <AssociationConnector Association="SynpasContextModel.RecognitionRecognitionType" />
+        <EntityTypeShape EntityType="SynpasContextModel.Objectif" Width="1.5" PointX="6.25" PointY="7.375" />
+        <AssociationConnector Association="SynpasContextModel.ObjectifUsers" />
+        <AssociationConnector Association="SynpasContextModel.TaskObjectif" />
+        <EntityTypeShape EntityType="SynpasContextModel.WorkFlow" Width="1.5" PointX="9.375" PointY="9.75" />
+        <EntityTypeShape EntityType="SynpasContextModel.Statut" Width="1.5" PointX="9" PointY="12.125" />
+        <AssociationConnector Association="SynpasContextModel.WorkFlowStatut" />
+        <AssociationConnector Association="SynpasContextModel.WorkFlowObjectif" />
+        <AssociationConnector Association="SynpasContextModel.CollectedPointPoint" />
+        <AssociationConnector Association="SynpasContextModel.RecognitionEventEventType" />
+        <EntityTypeShape EntityType="SynpasContextModel.GivebalePoint" Width="1.5" PointX="0.625" PointY="6.75" FillColor="Red" />
+        <EntityTypeShape EntityType="SynpasContextModel.Department" Width="1.5" PointX="2.375" PointY="0.5" />
+        <AssociationConnector Association="SynpasContextModel.DepartmentUsers" />
+        <EntityTypeShape EntityType="SynpasContextModel.GiftShop" Width="1.5" PointX="13.75" PointY="1.125" FillColor="Yellow" />
+        <EntityTypeShape EntityType="SynpasContextModel.DemandeGiftShop" Width="1.5" PointX="8.625" PointY="1.25" FillColor="Yellow" />
+        <AssociationConnector Association="SynpasContextModel.DemandeGiftShopUsers" />
+        <AssociationConnector Association="SynpasContextModel.DemandeGiftShopGiftShop" />
+        <EntityTypeShape EntityType="SynpasContextModel.StatusDemande" Width="1.5" PointX="16" PointY="0.5" FillColor="Yellow" />
+        <EntityTypeShape EntityType="SynpasContextModel.WorkflowDemande" Width="1.5" PointX="11" PointY="0.875" FillColor="Yellow" />
+        <AssociationConnector Association="SynpasContextModel.WorkflowDemandeDemandeGiftShop" />
+        <AssociationConnector Association="SynpasContextModel.WorkflowDemandeStatusDemande" />
+        </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

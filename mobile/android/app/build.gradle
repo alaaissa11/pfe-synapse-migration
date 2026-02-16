@@ -1,0 +1,112 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'dagger.hilt.android.plugin'
+    id 'kotlin-kapt'
+    id("androidx.navigation.safeargs")
+    id("kotlin-parcelize")
+
+}
+android {
+    namespace = "com.example.synapse"
+    compileSdk 32
+    buildFeatures {
+        viewBinding true
+        buildConfig true
+
+    }
+    defaultConfig {
+        applicationId "com.example.synapse"
+        minSdk 21
+        targetSdk 33
+        versionCode 1
+        versionName "1.0"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+    signingConfigs {
+        release {
+            storeFile file("${project.rootDir}\\ulm.jks")
+            storePassword "ulmaddinn"
+            keyAlias "key0"
+            keyPassword "ulmaddinn"
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        staging {
+            signingConfig signingConfigs.debug
+            minifyEnabled false
+            debuggable true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        benchmark {
+            signingConfig signingConfigs.debug
+            matchingFallbacks = ['release']
+            debuggable false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_11.toString()
+    }
+}
+dependencies {
+    //Implementation
+    implementation project(":domain")
+    //Implementation
+    implementation project(":data")
+    implementation 'androidx.core:core-ktx:1.8.0'
+    implementation 'androidx.appcompat:appcompat:1.4.2'
+    implementation 'com.google.android.material:material:1.6.1'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.3'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.4.0'
+    // Splash Screen
+    implementation 'androidx.core:core-splashscreen:1.0.0-rc01'
+    //Splash Screen
+    implementation 'pl.droidsonroids.gif:android-gif-drawable:1.2.22'
+    //Core
+    implementation 'androidx.core:core-ktx:1.8.0'
+    implementation 'androidx.navigation:navigation-fragment-ktx:2.5.0'
+    implementation 'androidx.navigation:navigation-ui-ktx:2.5.0'
+    implementation("androidx.navigation:navigation-fragment:2.5.0")
+    implementation("androidx.navigation:navigation-ui:2.5.0")
+    //Hilt
+    implementation("com.google.dagger:hilt-android:2.41")
+    kapt "com.google.dagger:hilt-android-compiler:2.38.1"
+    //progress bar
+    implementation 'com.github.MackHartley:RoundedProgressBar:3.0.0'
+    //ViewModel
+    implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.6.0")
+    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.5.0")
+    //Timber
+    implementation("com.jakewharton.timber:timber:4.7.1")
+    //Gson
+    implementation("androidx.annotation:annotation:1.4.0")
+    implementation("com.google.code.gson:gson:2.8.8")
+    //Glide
+    implementation("com.github.bumptech.glide:glide:4.12.0")
+    implementation("com.squareup.okhttp3:okhttp:4.9.3")
+
+    //Firebase
+
+
+    // imagePicker
+    implementation 'com.github.dhaval2404:imagepicker:1.7.1'
+
+    //EasyPermission
+    implementation 'pub.devrel:easypermissions:3.0.0'
+
+    implementation 'com.github.CanHub:Android-Image-Cropper:4.3.2'
+
+    implementation 'com.github.seifhjh:RecyclerScrollViewPager:1.0.2'
+}
+

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Geoma Thin Demo.otf">
+            <string>GeomaThinDemo</string>
+        </array>
+        <array key="geoma-regular-demo.ttf">
+            <string>GeomaRegularDemo</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="HistoryPointTableViewCell" customModule="Synapse" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="93"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="93"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="3jW-oY-JXk">
+                        <rect key="frame" x="30" y="10" width="260" height="73"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="GreenPoint" translatesAutoresizingMaskIntoConstraints="NO" id="fEW-A0-4rC">
+                                <rect key="frame" x="20" y="14" width="18" height="18"/>
+                                <color key="tintColor" red="0.0078431372550000003" green="0.69803921570000005" blue="0.69803921570000005" alpha="1" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="18" id="8kn-Os-rwo"/>
+                                    <constraint firstAttribute="height" constant="18" id="TUH-7B-VjC"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Points recieved" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ssS-sa-WIU">
+                                <rect key="frame" x="48" y="15" width="97" height="15.5"/>
+                                <fontDescription key="fontDescription" name="GeomaRegularDemo" family="Geoma Regular Demo" pointSize="14"/>
+                                <color key="textColor" red="0.0078431372550000003" green="0.69803921570000005" blue="0.69803921570000005" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="3:59 PM" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="iAw-9d-Ibq">
+                                <rect key="frame" x="204" y="15" width="36" height="11"/>
+                                <fontDescription key="fontDescription" name="GeomaThinDemo" family="Geoma Thin Demo" pointSize="10"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="You recieved points from Farah Farah" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zMP-NZ-9Uj">
+                                <rect key="frame" x="20" y="40.5" width="150" height="22.5"/>
+                                <fontDescription key="fontDescription" name="ArialMT" family="Arial" pointSize="10"/>
+                                <color key="textColor" red="0.43921568630000002" green="0.43921568630000002" blue="0.43921568630000002" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="+ 300 points" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fWT-Zj-irm">
+                                <rect key="frame" x="158.5" y="45.5" width="81.5" height="12.5"/>
+                                <fontDescription key="fontDescription" name="GeomaRegularDemo" family="Geoma Regular Demo" pointSize="14"/>
+                                <color key="textColor" red="0.0078431372550000003" green="0.69803921570000005" blue="0.69803921570000005" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="iAw-9d-Ibq" secondAttribute="trailing" constant="20" id="9o4-uY-yxh"/>
+                            <constraint firstItem="ssS-sa-WIU" firstAttribute="leading" secondItem="fEW-A0-4rC" secondAttribute="trailing" constant="10" id="B9H-h7-MKW"/>
+                            <constraint firstItem="iAw-9d-Ibq" firstAttribute="top" secondItem="3jW-oY-JXk" secondAttribute="top" constant="15" id="ITB-Nz-Mel"/>
+                            <constraint firstItem="fWT-Zj-irm" firstAttribute="centerY" secondItem="zMP-NZ-9Uj" secondAttribute="centerY" id="Zzh-SF-prS"/>
+                            <constraint firstItem="ssS-sa-WIU" firstAttribute="top" secondItem="3jW-oY-JXk" secondAttribute="top" constant="15" id="aJY-NL-fgs"/>
+                            <constraint firstAttribute="bottom" secondItem="fWT-Zj-irm" secondAttribute="bottom" constant="15" id="c9E-RC-9nc"/>
+                            <constraint firstItem="fEW-A0-4rC" firstAttribute="leading" secondItem="3jW-oY-JXk" secondAttribute="leading" constant="20" id="ckF-BF-OoJ"/>
+                            <constraint firstAttribute="trailing" secondItem="zMP-NZ-9Uj" secondAttribute="trailing" constant="90" id="kNV-q7-0dH"/>
+                            <constraint firstItem="zMP-NZ-9Uj" firstAttribute="top" secondItem="ssS-sa-WIU" secondAttribute="bottom" constant="10" id="l5J-ml-2Ou"/>
+                            <constraint firstAttribute="height" constant="73" id="mKH-ud-Qq0"/>
+                            <constraint firstAttribute="bottom" relation="lessThanOrEqual" secondItem="zMP-NZ-9Uj" secondAttribute="bottom" constant="10" id="pbo-hD-qdL"/>
+                            <constraint firstItem="zMP-NZ-9Uj" firstAttribute="leading" secondItem="3jW-oY-JXk" secondAttribute="leading" constant="20" id="s8V-iB-rke"/>
+                            <constraint firstAttribute="trailing" secondItem="fWT-Zj-irm" secondAttribute="trailing" constant="20" id="zRO-AC-cfz"/>
+                            <constraint firstItem="fEW-A0-4rC" firstAttribute="top" secondItem="3jW-oY-JXk" secondAttribute="top" constant="14" id="zdE-HN-qdY"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="3jW-oY-JXk" secondAttribute="trailing" constant="30" id="KBl-jl-tMV"/>
+                    <constraint firstItem="3jW-oY-JXk" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="TSb-g8-2ZC"/>
+                    <constraint firstAttribute="bottom" secondItem="3jW-oY-JXk" secondAttribute="bottom" constant="10" id="ogE-MK-nKE"/>
+                    <constraint firstItem="3jW-oY-JXk" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="30" id="xn8-8U-vGi"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="cardView" destination="3jW-oY-JXk" id="MCb-HP-w0k"/>
+                <outlet property="dateLabel" destination="iAw-9d-Ibq" id="dqT-I1-u69"/>
+                <outlet property="descriptionLabel" destination="zMP-NZ-9Uj" id="av4-JS-z2M"/>
+                <outlet property="iconImageView" destination="fEW-A0-4rC" id="bsS-KN-XXu"/>
+                <outlet property="pointLabel" destination="fWT-Zj-irm" id="2ZJ-eL-gLQ"/>
+                <outlet property="titleLabel" destination="ssS-sa-WIU" id="O8t-w4-GQb"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="89.397321428571431"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="GreenPoint" width="24" height="24"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

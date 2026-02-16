@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="geoma-regular-demo.ttf">
+            <string>GeomaRegularDemo</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="AddTasksTableViewCell" customModule="Synapse" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="100"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="100"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="qdU-u8-opm">
+                        <rect key="frame" x="30" y="10" width="260" height="80"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nvY-02-cyz">
+                                <rect key="frame" x="172" y="45" width="66" height="20"/>
+                                <color key="backgroundColor" red="0.074509803920000006" green="0.36470588240000001" blue="0.87450980389999999" alpha="1" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="66" id="Exv-Oy-Dcb"/>
+                                    <constraint firstAttribute="height" constant="20" id="nla-pI-4Gm"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="GeomaRegularDemo" family="Geoma Regular Demo" pointSize="8"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" title="Add">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <connections>
+                                    <action selector="buttonAddedTappedWithSender:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="G3h-rQ-bmf"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JJw-xa-QZ9">
+                                <rect key="frame" x="20" y="15" width="142" height="0.0"/>
+                                <fontDescription key="fontDescription" name="ArialMT" family="Arial" pointSize="12"/>
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="nvY-02-cyz" firstAttribute="leading" secondItem="JJw-xa-QZ9" secondAttribute="trailing" constant="10" id="0X2-pY-tle"/>
+                            <constraint firstAttribute="bottom" secondItem="nvY-02-cyz" secondAttribute="bottom" constant="15" id="6NJ-iE-VFb"/>
+                            <constraint firstAttribute="height" constant="80" id="k4L-hP-byn"/>
+                            <constraint firstAttribute="trailing" secondItem="nvY-02-cyz" secondAttribute="trailing" constant="22" id="sOV-Rn-gjT"/>
+                            <constraint firstItem="JJw-xa-QZ9" firstAttribute="top" secondItem="qdU-u8-opm" secondAttribute="top" constant="15" id="upp-i1-dUb"/>
+                            <constraint firstItem="JJw-xa-QZ9" firstAttribute="leading" secondItem="qdU-u8-opm" secondAttribute="leading" constant="20" id="zfr-3P-zyQ"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="qdU-u8-opm" secondAttribute="trailing" constant="30" id="6Mb-NN-A6C"/>
+                    <constraint firstItem="qdU-u8-opm" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="HEI-wt-eIB"/>
+                    <constraint firstAttribute="bottom" secondItem="qdU-u8-opm" secondAttribute="bottom" constant="10" id="ivN-mE-Osi"/>
+                    <constraint firstItem="qdU-u8-opm" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="30" id="kq4-Us-g5W"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="addBtn" destination="nvY-02-cyz" id="WA0-cj-EHZ"/>
+                <outlet property="cardView" destination="qdU-u8-opm" id="E5B-jP-NB8"/>
+                <outlet property="taskDescription" destination="JJw-xa-QZ9" id="9F9-6v-qMr"/>
+            </connections>
+            <point key="canvasLocation" x="139" y="84"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

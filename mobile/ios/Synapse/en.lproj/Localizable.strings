@@ -1,0 +1,277 @@
+/* 
+ Localizable.strings
+ Synapse
+ 
+ Created by macbook on 20/7/2022.
+ 
+ */
+
+// Mark: Login
+"sign_in_title" = "Sign In";
+"sign_in_sous_title" = "Enter your Email adress and your password to continue";
+"sign_in_button" = "Log in";
+"error_message_email" = "The email address is invalid";
+"error_message_password" = "The password is required";
+"error_message_missing_fields" = "One of the fields is missing";
+"error_message_error_sign_in" = "Please verify your email address or your password";
+"forget_password_error" = "Please verify your email address";
+"error_message_missing_field_email" = "The field email address is missing";
+"textField_password" = "Password";
+"forget_password_label" = "forget password !";
+"forget_password_title" = "Forget password";
+"forget_password_sous_title" = "Enter your Email address";
+"forget_password_button" = "Send";
+"Log_in_to_your_account_label" = "Log in to your account";
+"verification_code_sous—title" = "Enter the verification code";
+"verification_code_button" = "Verify";
+"verification_code_text_field" = "Verification code";
+"verification_code_error" = "Incorrect code";
+"error_message_missing_code" = "The field code is missing";
+"error_message_code" = "Please enter your verification code";
+"new_password_title" = "New password";
+"new_password_sous_title" = "Your password must be secure and contains at least 8 characters";
+"textField_confirm_password" = "Confirm password";
+"new_password_error_message_matching" = "Sorry, your Passwords were not matching";
+"new_password_error_message" = "Minimum 8 characters at least 1 Uppercase Alphabet, 1 Lowercase Alphabet, 1 Number and 1 Special Character";
+"popup_login_title" = "Password changed successfully";
+
+"error_message_select" = "Please select company";
+"error_converting_to_json" = "Erreur lors de la conversion des données en json";
+"something_went_wrong" =  "Oups! Une erreur est survenue. Merci d'essayer plus tard";
+
+
+// tabBar
+"tab_home" = "Home";
+"tab_Recognition" = "Recognition";
+"tab_More" = "More";
+"tab_LeadBoard" = "LeaderBoard";
+
+
+//home
+"home_welcome" = "Welcome!";
+"home_card_have" = "You have";
+"home_card_give" = "points to offer";
+"seeAllButton" = "See all";
+"home_recognition" = "Recent recognitions";
+"home_objectives" = "Goals in Progress";
+"home_no_objectives" = "You don't have goals for the moment";
+"home_no_notification" = "You don't have notifications for the moment";
+"home_details_btn" = "Details";
+"home_addRecognition_btn" = "Recognize a peer";
+"home_setGoal_btn" = "Set a goal";
+
+// LeaderBoard
+"leaderBoard_Generous" = "Top generous";
+"LeaderBoard_appreciated" = "Top appreciated";
+
+
+// Filter
+"filter_this_month" = "This month";
+"filter_last_month" = "Last month ";
+"filter_last3_months" = "Last 3 months";
+"filter_this_week" = "This week";
+
+
+// More
+"more_settings" = "Settings";
+"more_giftShop" = "Giftshop";
+"more_DevPer" = "Personal development";
+"more_log_out" = "Log out";
+"log_out_message" = "Are you sure to leave for now ?";
+
+//button
+"yes_button" = "Yes";
+"no_button" = "No";
+"cancel_button" = "Cancel";
+"save_button" = "Save";
+"continue_button" = "Continue";
+"confirm_button" = "Confirm";
+"back_button" = "Back";
+
+//giftshop
+"giftshop_units" = "remaining units";
+"giftshop_days" = "remaining";
+"giftshop_button" = "Redeem";
+"giftshop_title" = "Giftshop";
+"giftshop_message" = "Are you sure to claim this gift ?";
+
+
+//Settings
+"settings_label" = "Notifications alerts";
+"settings_hour" = "hour";
+"settings_hours" = "hours";
+"settings_until" = "Until next reactivation";
+"settings_Title" = "Trun off notifications";
+
+//profil
+"profil_pts_give" = "Points to offer";
+"profil_pts_spend" = "Points to redeem";
+"profil_btn" = "Redeem Points";
+"profil_Title" = "Profile";
+
+//edit profil
+"Editprofil_fullName" = "Full name";
+"Editprofil_firstName" = "First name";
+"Editprofil_LastName" = "Last name";
+"Editprofil_function" = "Function";
+"Editprofil_error_firstName" = "Please enter your first name";
+"Editprofil_error_lastName" = "Please enter your last name";
+"Editprofil_success_toast" = "profile updated successfully";
+"editProfil_Title" = "Edit Profile";
+"camera" = "Camera";
+"gallerie" = "Gallery";
+//notification
+"notification_recognition" = "Recognition";
+"notification_gift" = "Gifts";
+"notification_like" = "Likes";
+"notification_comment" = "Comments";
+"notification_challenges" = "Challenges";
+//Recognition
+"recognition_Title" = "Recognition";
+"recognition_Sous_Title" = "Recognition feed";
+"recognition_Received" = "Received";
+"recognition_points_for" = "points for";
+"recognition_Comments" = "Comments";
+"recognition_Comment" = "Comment";
+"recognition_Likes" = "Likes";
+"recognition_Like" = "Like";
+"recognition_and" = "and";
+"recognition_others" = "others";
+"recognition_other" = "other";
+"recognition_from" = "from";
+"recognition_preview" = "Preview";
+"recognition_addComment" = "Write a comment…";
+
+// Add Recognition
+"addRecognition_Recognize_peer" = "Recognize a peer";
+"addRecognition_type" = "Recognition type";
+"addRecognition_points" = "Points to offer (you have ";
+"addRecognition_pointsLeft" = " points)";
+"addRecognition_upload" = "Upload a photo (optional)";
+"addRecognition_upload_btn" = "Upload";
+"addRecognition_comment" = "comment (optional)";
+"addRecognition_Add_comment" = "Add Comment";
+"addRecognition_visibilty" = "Public post";
+"addRecognition_Recent" = "Recently recognized";
+"addRecognition_reset" = "Reset";
+"addRecognition_Choose_peer" = "Choose a peer";
+"addRecognition_toast" = "Recognition added successfully ";
+"addRecognition_error_point" = "Points should be positive";
+"addRecognition_error_solde_point" = "You don't have enough points";
+"addRecognition_error_peer" = "Please select a peer";
+"addRecognition_error_type" = "Please select a recognition type";
+"addRecognition_show_preview" = "Show preview";
+"addRecognition_dont_show_preview" = "Don't show preview";
+"addRecognition_not_visible" = "Not visible to everyone";
+"addRecognition_visible" = "Visible to everyone";
+"addRecognition_error" = "Error when adding recognition";
+
+// historique
+"history_Title" = "History";
+"history_Gifts" = "Gifts";
+"history_Period" = "Period";
+"history_receivedPoints" = "Points received";
+"history_sentPoints" = "Points sent";
+"history_received_message" = "You received points from ";
+"history_sent_message" = "You sent points to";
+"history_gift_title" = "Gift redeemed ";
+"history_gift_message" = "You have redeemed a";
+"history_all_type" = "All";
+"history_sent_type" = "Sent";
+"history_received_type" = "Received";
+
+//Goals
+"goals_Title" = "Goals";
+"goals_myTeam" = "My team goals ";
+"goals_myGoals" = "My goals";
+"goals_inProgress" = "In progress";
+"goals_done" = "Done";
+"goals_all" = "All";
+"goals_by" = "By : ";
+
+// details
+"details_goals_manager" = "Manager";
+"details_goals_note" = "Note";
+"details_goals_tasks" = "Tasks";
+"details_goals_comment" = "Comment(optional)";
+"details_goals_add_comment" = "Add comment";
+"details_goals_submit_btn" = "Submit";
+"details_goals_done_btn" = "Done";
+"details_goals_complete_btn" = "Complete";
+"details_goals_collab" = "Collaborator";
+"details_goals_endObj_btn" = "End objective";
+"details_goals_popup" = "Are you sure to end goal ?";
+"details_goals_popup_question" = "would you like to contribute the awards attributed to this objective ?";
+"details_goals_Toast_task" = "Task submitted successfully";
+"details_goals_Toast_Goal" = "Goal closed successfully";
+"no_note" = "No note";
+"points" = "Points";
+"date" = "Date";
+"description" = "Description";
+"bagde" = "Badge";
+"no_comments" = "No comments for the moment";
+// set a Goal
+"set_goal_title" = "Set a Goal";
+"set_goal_select_collab" = "Select a collaborator";
+"set_goal_search" = "Search";
+"set_goal_Name_Goal" = "Goal name";
+"set_goal_skill" = "Skills to enhance";
+"set_goal_date_title" = "Due date";
+"set_goal_add_date" = "Add a date";
+"set_goal_note" = "Note (optional)";
+"set_goal_addNote" = "Note";
+"set_goal_error_name" = "Please enter a goal name";
+"set_goal_toast" = "Goal added successfully";
+"set_goal_error_collab" = "Please select a collaborator";
+"set_goal_error_task" = "Please choose tasks";
+"set_goal_error_date" = "Please enter deadline date";
+
+
+//company
+"company_title" = "Company";
+"company_sous_title" = "Choose your company to continue";
+"company_btn" = "Next";
+
+
+
+//onBoarding
+"next_btn" = "Next";
+"skip_btn" = "Skip";
+"started_btn" = "Get Started";
+"onboarding_Recognition" = "Recognition";
+"onboarding_title1" = " in the workplace !";
+
+"onboarding_sous_title1" = "Recognition ";
+"onboarding_sous_title1_2" = "is the acknowledgment of a company’s staff for ";
+"onboarding_sous_title1_3" = "outstanding performance ! ";
+"onboarding_sous_title1_4" = "With Synapse you can be ";
+"onboarding_sous_title1_5" = "awarded ";
+"onboarding_sous_title1_6" = "by your peers thanks to its ";
+"onboarding_sous_title1_7" = "peer to peer ";
+"onboarding_sous_title1_8" = "recognition feature,";
+
+
+"onboarding_title21" = "Improve your Team’s ";
+"onboarding_title22" = "Skills !";
+
+
+"onboarding_sous_title2_1" = "Thanks to ";
+"onboarding_sous_title2_2" = "Personal development";
+"onboarding_sous_title2_3" = "Feature Synapse will help you to ensure better ";
+"onboarding_sous_title2_4" = "skills enhancement ";
+"onboarding_sous_title2_5" = "for you and your ";
+"onboarding_sous_title2_6" = "team’s performance !";
+
+
+"onboarding_title3" = "Giftshop !";
+"onboarding_sous_title3_1" = "A ";
+"onboarding_sous_title3_2" = "giftshop ";
+"onboarding_sous_title3_3" = "will be at your disposal to ";
+"onboarding_sous_title3_4" = "redeem your Jackpot points ";
+"onboarding_sous_title3_5" = "enjoy awesome suggested ";
+"onboarding_sous_title3_6" = "gifts";
+"onboarding_sous_title3_7" = "!";
+
+//DetailsGoalManagerView
+"end_goal" = "End goal";
+"comment_optionnal" = "Comment (optional)";

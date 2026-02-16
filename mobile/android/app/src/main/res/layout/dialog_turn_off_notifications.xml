@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:padding="16dp"
+    android:layout_margin="32dp"
+    android:layout_height="wrap_content">
+
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/turn_off_notifications"
+        android:textAppearance="@style/black_large_geoma_regular_text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/tv_1_hour"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="30dp"
+        android:gravity="center_horizontal"
+        android:text="@string/_1_hour"
+        android:textAppearance="@style/white_small_geoma_light_text"
+        android:textColor="@color/grey_700"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@+id/textView2"
+        app:layout_constraintStart_toStartOf="parent"
+         />
+
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/sw_1_hour"
+        android:layout_width="46dp"
+        android:layout_height="26dp"
+        android:layout_marginEnd="30dp"
+        android:buttonTint="@color/main_secondary"
+        android:enabled="true"
+        android:theme="@style/FilterSwitchThemeBlue"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tv_1_hour"
+        app:layout_constraintBottom_toBottomOf="@id/tv_1_hour"/>
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/tv_3_hours"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="30dp"
+        android:gravity="center_horizontal"
+        android:text="@string/_3_hours"
+        android:textAppearance="@style/white_small_geoma_light_text"
+        android:textColor="@color/grey_700"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@+id/tv_1_hour"
+        app:layout_constraintStart_toStartOf="parent"
+        />
+
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/sw_3_hours"
+        android:layout_width="46dp"
+        android:layout_height="26dp"
+        android:layout_marginEnd="30dp"
+        android:buttonTint="@color/main_secondary"
+        android:enabled="true"
+        android:theme="@style/FilterSwitchThemeBlue"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tv_3_hours"
+        app:layout_constraintBottom_toBottomOf="@id/tv_3_hours"/>
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/tv_24_hours"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="30dp"
+        android:gravity="center_horizontal"
+        android:text="@string/_24_hours"
+        android:textAppearance="@style/white_small_geoma_light_text"
+        android:textColor="@color/grey_700"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@+id/tv_3_hours"
+        app:layout_constraintStart_toStartOf="parent"
+        />
+
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/sw_24_hours"
+        android:layout_width="46dp"
+        android:layout_height="26dp"
+        android:layout_marginEnd="30dp"
+        android:buttonTint="@color/main_secondary"
+        android:enabled="true"
+        android:theme="@style/FilterSwitchThemeBlue"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tv_24_hours"
+        app:layout_constraintBottom_toBottomOf="@id/tv_24_hours"/>
+
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/tv_until_next"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="30dp"
+        android:gravity="center_horizontal"
+        android:text="@string/until_next_reactivation"
+        android:textAppearance="@style/white_small_geoma_light_text"
+        android:textColor="@color/grey_700"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@+id/tv_24_hours"
+        app:layout_constraintStart_toStartOf="parent"
+        />
+
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/sw_until_next"
+        android:layout_width="46dp"
+        android:layout_height="26dp"
+        android:layout_marginEnd="30dp"
+        android:buttonTint="@color/main_secondary"
+        android:enabled="true"
+        android:theme="@style/FilterSwitchThemeBlue"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tv_until_next"
+        app:layout_constraintBottom_toBottomOf="@id/tv_until_next"/>
+
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/no"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="5dp"
+        android:layout_marginBottom="20dp"
+        android:backgroundTint="@android:color/transparent"
+        android:fontFamily="@font/geoma_regular_demo"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="@string/cancel"
+        android:textColor="@color/grey_700"
+        app:cornerRadius="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/yes"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_until_next"
+        app:rippleColor="@color/grey_400"
+        app:strokeColor="@color/grey_500"
+        app:strokeWidth="0.5dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/yes"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="10dp"
+        android:backgroundTint="@color/main_secondary"
+        android:fontFamily="@font/geoma_regular_demo"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="@string/save"
+        android:textColor="@color/white"
+        app:cornerRadius="8dp"
+        app:layout_constraintBottom_toBottomOf="@id/no"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/no"
+        app:layout_constraintTop_toTopOf="@+id/no"
+        app:rippleColor="@color/grey_400"
+        app:strokeColor="@color/main_secondary"
+        app:strokeWidth="1dp" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home"
+        android:title="@string/home" />
+
+    <item
+        android:id="@+id/recognitionFragmentTab"
+        android:icon="@drawable/ic_recognition"
+        android:title="@string/recognition" />
+
+    <item
+        android:id="@+id/leaderboardFragment"
+        android:icon="@drawable/ic_leaderbord"
+        android:title="@string/leaderbord" />
+    <item
+        android:id="@+id/settingsFragment"
+        android:icon="@drawable/ic_more"
+        android:title="@string/more" />
+
+</menu>

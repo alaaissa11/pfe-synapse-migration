@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/splachScreenFragment">
+
+    <fragment
+        android:id="@+id/splachScreenFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.splachscreen.SplachScreenFragment"
+        android:label="SplachScreenFragment">
+
+        <action
+            android:id="@+id/action_splachScreenFragment_to_SigninForgetPasswordnavigation"
+            app:destination="@id/SigninForgetPasswordnavigation"
+            app:launchSingleTop="true"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splachScreenFragment_to_Homenavigation"
+            app:destination="@id/home" />
+        <action
+            android:id="@+id/action_splachScreenFragment_to_homeHostFragment"
+            app:destination="@id/homeHostFragment"
+            app:launchSingleTop="true"
+            app:popUpToInclusive="true" />
+
+        <action
+            android:id="@+id/action_splachScreenFragment_to_wizardFirstFragment"
+            app:destination="@id/wizardFirstFragment"
+            app:launchSingleTop="true"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <navigation
+        android:id="@+id/SigninForgetPasswordnavigation"
+        app:startDestination="@id/signinFragment">
+        <fragment
+            android:id="@+id/signinFragment"
+            android:name="com.example.synapse.ui.presentation.fragments.signin.SigninFragment"
+            android:label="SigninFragment">
+            <action
+                android:id="@+id/action_signinFragment_to_forgotPasswordFragment"
+                app:destination="@id/forgotPasswordFragment" />
+            <action
+                android:id="@+id/action_signinFragment_to_forgotPasswordFragment2"
+                app:destination="@id/forgotPasswordFragment" />
+            <action
+                android:id="@+id/action_signinFragment_to_fragmentChooseTenant2"
+                app:destination="@id/fragmentChooseTenant2" />
+            <action
+                android:id="@+id/action_signinFragment_to_newPasswordFragment"
+                app:destination="@id/newPasswordFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/forgotPasswordFragment"
+            android:name="com.example.synapse.ui.presentation.fragments.forgotpassword.ForgotPasswordFragment"
+            android:label="ForgotPasswordFragment">
+
+            <action
+                android:id="@+id/action_forgotPasswordFragment_to_signinFragment"
+                app:destination="@id/signinFragment" />
+            <action
+                android:id="@+id/action_forgotPasswordFragment_to_verificationCodeFragment"
+                app:destination="@id/verificationCodeFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/verificationCodeFragment"
+            android:name="com.example.synapse.ui.presentation.fragments.forgotpassword.VerificationCodeFragment"
+            android:label="VerificationCodeFragment">
+            <argument
+                android:name="verificationCode"
+                app:argType="string" />
+            <argument
+                android:name="mail"
+                app:argType="string" />
+            <action
+                android:id="@+id/action_verificationCodeFragment_to_newPasswordFragment"
+                app:destination="@id/newPasswordFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/newPasswordFragment"
+            android:name="com.example.synapse.ui.presentation.fragments.forgotpassword.NewPasswordFragment"
+            android:label="NewPasswordFragment">
+            <argument
+                android:name="verificationCode"
+                app:argType="string"
+                app:nullable="true" />
+            <argument
+                android:name="mail"
+                app:argType="string" />
+            <argument
+                android:name="defaultPassword"
+                app:argType="boolean" />
+        </fragment>
+        <fragment
+            android:id="@+id/fragmentChooseTenant2"
+            android:name="com.example.synapse.ui.presentation.fragments.signin.FragmentChooseTenant"
+            android:label="FragmentChooseTenant" />
+        <action
+            android:id="@+id/action_global_homeHostFragment"
+            app:destination="@id/homeHostFragment"
+            app:launchSingleTop="true"
+            app:popUpToInclusive="true" />
+
+
+    </navigation>
+    <fragment
+        android:id="@+id/homeHostFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.home.HomeHostFragment"
+        android:label="HomeHostFragment" >
+
+        <action
+            android:id="@+id/action_homeHostFragment_to_SigninForgetPasswordnavigation3"
+            app:destination="@id/SigninForgetPasswordnavigation"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/wizardFirstFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.wizard.WizardFirstFragment"
+        android:label="WizardFirstFragment" >
+
+        <action
+            android:id="@+id/action_wizardFirstFragment_to_wizardSecondFragment"
+            app:destination="@id/wizardSecondFragment"
+            app:popUpToInclusive="true" />
+
+        <action
+            android:id="@+id/action_wizardFirstFragment_to_SigninForgetPasswordnavigation"
+            app:destination="@id/SigninForgetPasswordnavigation"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:launchSingleTop="true"
+            app:popUpToInclusive="true" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/wizardSecondFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.wizard.WizardSecondFragment"
+        android:label="WizardFirstFragment" >
+
+        <action
+            android:id="@+id/action_wizardSecondFragment_to_wizardThirdFragment"
+            app:destination="@id/wizardThirdFragment"
+            app:popUpToInclusive="true" />
+
+        <action
+            android:id="@+id/action_wizardSecondFragment_to_SigninForgetPasswordnavigation"
+            app:destination="@id/SigninForgetPasswordnavigation"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:launchSingleTop="true"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/wizardThirdFragment"
+        android:name="com.example.synapse.ui.presentation.fragments.wizard.WizardThirdFragment"
+        android:label="WizardFirstFragment" >
+
+        <action
+            android:id="@+id/action_wizardThirdFragment_to_SigninForgetPasswordnavigation"
+            app:destination="@id/SigninForgetPasswordnavigation"
+            app:launchSingleTop="true"
+            app:popUpToInclusive="true" />
+    </fragment>
+</navigation>
